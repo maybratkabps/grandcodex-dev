@@ -2,3 +2,8 @@
   base = "frontend"
   command = "npm run build"
   publish = "public"
+
+[[redirects]]
+  from = "/login"
+  to = "/login.html"
+  status = 200
