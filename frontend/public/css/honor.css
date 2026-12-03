@@ -1,0 +1,24 @@
+/* GrandCodex — Honor petugas */
+table.ho{table-layout:fixed;min-width:860px}
+table.ho td{vertical-align:middle}
+table.ho input{padding:5px 7px}
+table.ho tfoot td{border-top:2px solid var(--line);background:var(--ro)}
+.obdates .dmy{flex:0 0 170px}
+.pctin{display:flex;align-items:center;gap:4px}
+@media (max-width:640px){
+#hoQ{flex:1 1 100% !important;max-width:none !important;width:100% !important}
+}
+.obdates{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.obdates input{width:170px}
+.obbox{border:1px solid color-mix(in srgb, var(--warn) 30%, var(--line));background:var(--warn-soft);border-radius:10px;padding:10px 14px}
+.obin{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px}
+.obin input{height:30px;width:150px;padding:0 6px}
+.obin span{font-size:12px;color:var(--muted)}
+#hoRows tr.obrow td{border-top:0;padding-top:0;background:color-mix(in srgb, var(--warn-soft) 45%, var(--card))}
+.volin{display:flex;gap:4px}
+.volin input{width:58px;flex:none}
+.volin select{flex:1;min-width:0;padding:0 4px}
+.pctin span{color:var(--muted);font-size:12px}
+#hoRows [data-o="pphrp"]{white-space:nowrap;font-size:11px}
+.isall{display:inline-flex;gap:6px;align-items:center;flex-wrap:nowrap}
+table.ho input{height:32px;padding:0 8px}

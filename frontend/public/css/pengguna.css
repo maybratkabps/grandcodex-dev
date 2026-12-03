@@ -1,0 +1,48 @@
+/* Akun: kotak user di bilah samping, Manajemen User, dialog user & ganti password */
+.side-user{display:flex;align-items:center;gap:4px;padding:10px 12px 10px 16px;border-top:1px solid var(--line);margin-top:auto}
+.side-user + .side-foot{margin-top:0}
+.su-who{min-width:0;flex:1;line-height:1.25}
+.su-who b{display:block;font-size:var(--fs-base);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.su-who small{color:var(--muted);font-size:var(--fs-xs)}
+.usr-head{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;justify-content:space-between;margin-bottom:14px}
+.usr-tbl td{white-space:normal}
+.usr-tbl .usr-f{display:flex;flex-wrap:wrap;gap:4px}
+.usr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.usr-grid label,.usr-pw label{display:block;font-size:var(--fs-sm);font-weight:var(--fw-semibold);margin-bottom:4px}
+.usr-grid input,.usr-grid select,.usr-pw input{width:100%}
+.usr-pw input{margin-bottom:10px}
+.usr-fh{display:flex;align-items:center;gap:12px;margin:16px 0 6px}
+.usr-fh label{font-size:var(--fs-sm);font-weight:var(--fw-semibold)}
+.usr-fitur{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px 16px;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;max-height:46vh;overflow:auto}
+.usr-fitur fieldset{border:0;padding:0;margin:0;min-width:0}
+.usr-fitur legend{font-size:var(--fs-xs);font-weight:var(--fw-bold);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:0;margin-bottom:4px}
+.usr-fitur label{display:flex;align-items:center;gap:7px;font-size:var(--fs-base);padding:3px 0;cursor:pointer}
+.usr-fitur.all{opacity:.55;pointer-events:none}
+/* Wallpaper halaman login (Manajemen User): pratinjau mini halaman login */
+#wpCard .actions{margin:0}
+.wp-row{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:22px;align-items:start}
+.wp-prev{--wp-accent:var(--accent);position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/10;border-radius:var(--r-lg);display:grid;grid-template-columns:44% 1fr;gap:5%;padding:6% 5%;
+  background:radial-gradient(45% 55% at 15% 20%, var(--pp-sage,#a4c8ae), transparent 70%),radial-gradient(45% 55% at 85% 80%, var(--pp-lav,#b8bed5), transparent 70%),radial-gradient(40% 50% at 85% 15%, var(--pp-beige,#e5d6b8), transparent 70%),var(--ro)}
+.wp-prev::before{content:"";position:absolute;inset:-24px;z-index:-1;background:var(--wp-img,none) center/cover no-repeat;filter:blur(12px);transform:scale(1.05)}
+.wp-mock{align-self:center;display:grid;gap:6px;padding:12% 10%;border-radius:10px;background:rgba(255,255,255,.72);box-shadow:0 8px 20px -12px rgba(0,0,0,.35)}
+.wp-mock i{width:34%;height:5px;border-radius:3px;background:var(--wp-accent)}
+.wp-mock b{font-size:15px;font-weight:700;color:#1d1c20;letter-spacing:-.02em}
+.wp-mock span{height:12px;border-radius:4px;background:#fff;border:1px solid rgba(0,0,0,.08)}
+.wp-mock em{height:14px;border-radius:4px;background:var(--wp-accent);margin-top:4px}
+.wp-art{border-radius:var(--r-sm);background:var(--wp-img,none) center/cover no-repeat}
+.wp-prev:not(.has) .wp-art{background:radial-gradient(circle at 50% 50%, rgba(255,255,255,.9) 0 26%, transparent 27%)}
+.wp-meta p{margin:0 0 10px;font-size:var(--fs-base);line-height:1.5}
+.wp-sw i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:8px;box-shadow:0 0 0 1px var(--line)}
+@media (max-width:760px){.wp-row{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- matriks hak akses: menu × aksi ---- */
+.rb-mx{width:100%;border-collapse:collapse;font-size:13px}
+.rb-mx th,.rb-mx td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:center}
+.rb-mx td:first-child,.rb-mx th:first-child{text-align:left}
+.rb-mx thead th{position:sticky;top:0;background:var(--card);font-size:12px;z-index:1}
+.rb-mx thead .lnk{font-weight:600;font-size:12px}
+.rb-mx tr.rb-g th{text-align:left;background:var(--ro);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.rb-mx input{width:16px;height:16px;margin:0;cursor:pointer}
+.usr-fitur.all .rb-mx{opacity:.4;pointer-events:none}
+.usr-fitur{max-height:52vh;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.usr-f .tag small{opacity:.7;font-size:10.5px;margin-left:3px;letter-spacing:.05em}

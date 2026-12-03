@@ -1,0 +1,201 @@
+/* GrandCodex — Rencana › RAB */
+/* ---- RAB ---- */
+.rabdocs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.rabdoc{display:grid;gap:1px;text-align:left;padding:7px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit;max-width:260px}
+.rabdoc small{font-size:11.5px;color:var(--muted)}
+.rabdoc.on{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 1px var(--accent) inset}
+.rabdoc.new{border-style:dashed;color:var(--accent)}
+#rabHead:not(.isnew) #rabHint{display:none}
+.rabtabs{display:flex;gap:4px;flex-wrap:wrap;margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.rabtabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:12.5px;padding:6px 10px;border-radius:999px;cursor:pointer}
+.rabtabs button i{font-style:normal;font-size:11px;color:var(--muted);margin-left:5px}
+.rabtabs button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.rabtabs button.on i{color:inherit;opacity:.85}
+.rab-sh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.rab-sh h3{margin:0;font-size:16px}
+.rab-sh .muted{font-size:12.5px}
+.rab-pre{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.rab-pre .spacer{flex:1}
+.rab-inl{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;color:var(--muted)}
+.rab-inl input{width:120px;height:30px}
+.rabt{min-width:1000px}
+.rabtrip{min-width:1060px}
+.rabtrip tr.rt1 td{border-bottom:0;padding-bottom:3px}
+.rabtrip tr.rt2 td{padding-top:0}
+.rt2-in{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}
+.rt2-in label{display:flex;align-items:center;gap:5px;margin:0;font-size:12.5px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}
+.rt2-in input,.rt2-in select{height:30px}
+.rt2-key{flex:1;min-width:280px}
+.rt2-key select{flex:1}
+.rabt td{vertical-align:top}
+.rabt td.num .lsub{white-space:nowrap}
+.rabt input,.rabt select{height:32px;font-size:13px}
+.rabt input[data-lf=org],.rabt input[data-lf=vol],.rabt input[data-tf=hari]{width:64px}
+.rabtrip tr.warn td{background:var(--warn-soft)}
+.rab-hot{display:grid;grid-template-columns:54px 1fr;gap:4px}
+.rab-cek{margin-top:14px}
+.rab-cek>b{display:block;margin-bottom:6px;font-size:13.5px}
+.rab-rk{max-width:640px}
+.rab-tl{border-collapse:collapse;font-size:11.5px;width:auto}
+.rab-tl thead tr:last-child th:not(.tl-nm){min-width:44px}
+.rab-tl th,.rab-tl td{border:1px solid var(--line);padding:3px 4px;text-align:center;white-space:nowrap}
+.rab-tl thead th{background:var(--ro);font-weight:600}
+.rab-tl th.sun{color:var(--danger)}
+.rab-tl .tl-nm{text-align:left;position:sticky;left:0;background:var(--card);z-index:1;min-width:200px}
+.rab-tl .tl-nm small{display:block;color:var(--muted);font-weight:400}
+.rab-tl .tl-nm.tl-sub{padding-left:18px}
+.tl-ev{border-radius:4px;font-weight:600;overflow:hidden;text-overflow:ellipsis;max-width:1px}
+.tl-leg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.tl-leg .tl-ev{padding:3px 8px;max-width:none;font-size:12px}
+.tl-pemut{background:hsl(260 60% 90%);color:hsl(260 50% 30%)}
+.tl-lokal{background:hsl(145 50% 88%);color:hsl(145 60% 22%)}
+.tl-remote{background:hsl(210 70% 89%);color:hsl(210 60% 28%)}
+.tl-sup{background:hsl(35 85% 87%);color:hsl(30 70% 28%)}
+.tl-luar{background:hsl(350 70% 90%);color:hsl(350 55% 32%)}
+.rabsecpick .rsp{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.rabsecpick .rsp label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;text-transform:none;letter-spacing:0;font-weight:500;margin:0;cursor:pointer;background:var(--card)}
+.rabsecpick .rsp label.on{border-color:var(--accent);background:var(--accent-soft)}
+.rabsecpick .rsp small{color:var(--muted)}
+.rabtabs button.add{border-style:dashed}
+.rbl-secs{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.rabsecpick .rsp label.nopagu{border-style:dashed;color:var(--muted)}
+.rabsecpick .rsp .rsp-more{border:1px dashed var(--line);background:transparent;color:var(--accent);font:inherit;font-size:12.5px;padding:5px 12px;border-radius:999px;cursor:pointer}
+.rabsecpick .rsp .rsp-more:hover{background:var(--accent-soft)}
+.rt-rute{margin:2px 0 8px;font-size:12.5px}
+.rt-path{display:flex;flex-wrap:wrap;align-items:center;gap:5px 7px}
+.rt-path>i{font-style:normal;color:var(--muted)}
+.rt-k{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:1px 4px 1px 3px;background:var(--card);color:var(--ink)}
+.rt-k small{display:inline-grid;place-items:center;min-width:17px;height:17px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:10.5px;font-weight:700}
+.rt-k button{border:0;background:transparent;color:var(--muted);font:inherit;cursor:pointer;padding:0 3px;line-height:1}
+.rt-k button:hover:not(:disabled){color:var(--accent)}
+.rt-k button:disabled{opacity:.3;cursor:default}
+.rt-legs{display:grid;gap:5px;margin-top:8px;padding:8px 10px;border:1px dashed var(--line);border-radius:var(--r);max-width:760px}
+.rt-leg{display:grid;grid-template-columns:20px minmax(0,1fr) 140px 30px;gap:6px;align-items:center}
+.rt-leg input{height:30px;font-size:12.5px}
+.rt-leg input[type=number]{text-align:right}
+.rab-tl td.tl-bad{box-shadow:inset 0 0 0 2px var(--danger)}
+
+/* ---- tab bagian RAB: aktif / non-aktif jelas berbeda ---- */
+.rabtabs{gap:6px;padding:8px;margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--ro)}
+.rabtabs button{font-size:13px;font-weight:600;padding:8px 14px;border:1px solid transparent;background:transparent;color:var(--muted);border-radius:9px;transition:background .12s,color .12s}
+.rabtabs button:hover{background:var(--card);color:var(--ink);border-color:var(--line)}
+.rabtabs button.on,.rabtabs button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.rabtabs button.on i{color:inherit;opacity:.9}
+.rabtabs button.add{border:1px dashed var(--line);color:var(--muted);font-weight:500}
+:root .rabtabs button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+
+/* ---- baris honor / bahan: volume langsung, satuan + Lainnya, detil POK terbaca penuh ---- */
+.rabitem td{padding-top:6px;padding-bottom:6px}
+.rabitem input[data-lf=vol]{width:80px}
+.rabitem select[data-lf=satSel]{width:100%}
+/* Belanja Modal: volume, satuan & harga di bawah uraian (tabel tidak menggulir mendatar) */
+.rabmodal .rab-mq{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.rabmodal .rab-mq input[data-lf=vol]{width:70px}
+.rabmodal .rab-mq-s{display:flex;gap:4px;flex:0 1 130px;min-width:96px}
+.rabmodal .rab-mq-s select{width:100%}
+.rabmodal .rab-mq input[data-lf=harga]{flex:1 1 130px;min-width:120px;width:auto}
+.rabmodal select[data-lf=ppn],.rabmodal select[data-lf=pph]{width:100%}
+.rabmodal select[data-lf=ppn]{padding-left:8px;padding-right:24px;min-width:78px}
+.rabmodal td.num,.rabmodal .lsub{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rabmodal tfoot td.num{text-align:right}
+.rabmodal .rab-mk{margin-top:6px}
+.rab-satx{margin-top:4px;width:100%}
+.rab-detnm{font-size:12px;line-height:1.35;margin-top:3px;color:var(--ink);white-space:normal;word-break:normal}
+.rab-detnm .muted{font-size:11.5px}
+/* "Dibebankan pada" di baris perjalanan: satu baris rapat, judul detil di bawah pilihan */
+.rt2-in{gap:8px 14px;margin-top:4px}
+.rt2-key{display:flex;align-items:flex-start;gap:8px;flex:1 1 360px;min-width:280px;color:var(--muted)}
+.rt2-key>span{white-space:nowrap;line-height:30px}
+.rt2-key>div{flex:1;min-width:0}
+.rt2-key select{width:100%}
+.rabtrip tr.rt2 td{padding-top:2px;padding-bottom:8px}
+
+/* ---- lintasan: tombol naik / turun ---- */
+.rt-leg{grid-template-columns:20px minmax(0,1fr) 140px auto 30px}
+.rt-mv{display:inline-flex;gap:2px}
+.rt-mv .ib{width:26px;height:28px;font-weight:700}
+.rt-mv .ib:disabled{opacity:.3}
+
+/* ---- pengawas: kampung yang diawasi ---- */
+.rab-pick{display:flex;flex-wrap:wrap;gap:4px}
+.rab-pick label{display:inline-flex;align-items:center;gap:4px;margin:0;padding:3px 8px;border:1px solid var(--line);border-radius:999px;font-size:12px;font-weight:500;text-transform:none;letter-spacing:0;cursor:pointer;color:var(--muted)}
+.rab-pick label.on{border-color:var(--accent);color:var(--ink);background:var(--accent-soft)}
+.rab-pick input{width:auto;height:auto;margin:0}
+
+/* Bulan Mulai / Bulan Selesai di dasar kartu item (Honor & Perjadin) */
+.rt2-bln{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted)}
+.rt2-bln label{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}
+.rt2-bln select{height:30px;min-width:150px}
+.rabitem tr.rl2 td{padding-top:0;padding-bottom:8px}
+.rabitem tr.rl2 .rt2-bln{margin-top:0;border-top:0;padding-top:0}
+
+/* Bulan Mulai / Selesai kolektif di dasar tiap bagian RAB */
+.rab-secbln{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-lg,12px);background:var(--ro);font-size:13px}
+.rab-secbln label{display:flex;align-items:center;gap:6px;margin:0;font-size:12.5px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}
+.rab-secbln select{height:32px;min-width:150px}
+
+/* ikon "!" keterangan biaya + tooltip (merah bila ada error) */
+.rab-i{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:700 12px/1 system-ui,sans-serif;cursor:help;vertical-align:1px;user-select:none}
+.rab-i.err{background:color-mix(in srgb, var(--danger) 18%, var(--card));color:var(--danger);box-shadow:0 0 0 1px color-mix(in srgb, var(--danger) 45%, transparent)}
+.rab-i:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#rabTip{position:fixed;z-index:300;max-width:min(380px,92vw);padding:8px 10px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.45;box-shadow:0 6px 22px rgba(0,0,0,.28);pointer-events:none;text-align:left;font-weight:400}
+#rabTip .e{color:#ffb4ae;margin-top:3px}
+
+/* RAB: hanya satu gulir vertikal (halaman); tabel di dalam bagian tidak punya gulir vertikal sendiri */
+#v-rab .tblwrap{max-height:none !important;overflow-y:visible !important}
+
+/* RAB: kolom No tidak turun baris; teks turun per kata (bukan per huruf) */
+#v-rab .rabt{table-layout:auto}
+#v-rab .rabt th:first-child,#v-rab .rabt td:first-child{white-space:nowrap;width:1%;word-break:keep-all;overflow-wrap:normal}
+#v-rab .rabt td,#v-rab .rabt th,#v-rab .rab-detnm{word-break:normal;overflow-wrap:break-word}
+
+/* Detil POK terpilih: satu tampilan teks (maks. 2 baris uraian), select transparan di atasnya */
+.rab-dsel{position:relative;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:4px 24px 4px 8px;min-height:32px;cursor:pointer}
+.rab-dsel::after{content:"▾";position:absolute;right:8px;top:6px;color:var(--muted);font-size:12px;pointer-events:none}
+.rab-dsel:hover{border-color:var(--accent)}
+.rab-dsel select{position:absolute;inset:0;width:100%;height:100% !important;opacity:0;cursor:pointer}
+#v-rab .rab-detnm{margin:0;font-size:12.5px;line-height:1.35}
+#v-rab .rab-detnm b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:600}
+#v-rab .rab-detnm .muted{display:block;font-size:11.5px}
+/* Peran & tanggal terbaca penuh */
+#v-rab .rabtrip th:nth-child(2){min-width:128px}
+#v-rab .rabtrip th:nth-child(6){min-width:152px}
+#v-rab .rabtrip th:nth-child(7){min-width:64px}
+#v-rab .rabtrip td select,#v-rab .rabtrip td input:not([type=checkbox]){min-width:0;width:100%;text-overflow:ellipsis}
+#v-rab .rabtrip td input[type=date]{min-width:140px}
+#v-rab .rabt th{white-space:normal;line-height:1.25}
+/* kolom Peran: pilihan tidak terpotong ("Penga…") */
+#v-rab .rabtrip th:nth-child(2){min-width:150px;width:150px !important}
+#v-rab .rabtrip select[data-tf=peran]{padding-left:10px;padding-right:26px;text-overflow:clip;min-width:118px}
+
+/* Bulan pelaksanaan: satu kolom, pilihan di pop up */
+.rab-blnpop{position:relative}
+.rab-blnpop>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:600;font-size:13px}
+.rab-blnpop>summary::-webkit-details-marker{display:none}
+.rab-blnpop[open]>summary,.rab-blnpop>summary:hover{border-color:var(--accent)}
+.rab-blnpop .rbp-in{position:absolute;z-index:40;left:0;top:calc(100% + 6px);width:min(420px,86vw);display:flex;flex-direction:column;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.rab-blnpop .rbp-in>label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rbp-mons{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.rbp-mons label{display:flex;align-items:center;gap:6px;margin:0;padding:6px 8px;border:1px solid var(--line);border-radius:8px;font-size:12.5px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink);cursor:pointer}
+.rbp-mons label.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+/* Banyak Rutinan Setahun (BLN/TW/SUB, Perjadin) */
+.rab-rutin{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin-top:12px;padding:10px 14px;border:1px solid var(--accent);border-radius:12px;background:var(--ro);font-size:13px}
+.rab-rutin label{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--ink)}
+.rab-rutin input{width:80px;height:32px}
+.rab-rutin-tot{color:var(--accent)}
+/* pop up bulan di dasar halaman: buka ke ATAS supaya tidak memanjangkan / merusak tata letak halaman; lebar mengikuti layar */
+.rab-secbln{position:relative}
+.rab-blnpop{position:static}
+.rab-blnpop .rbp-in{top:auto;bottom:calc(100% + 6px);left:12px;right:auto;max-width:calc(100% - 24px)}
+@media (max-width:640px){.rbp-mons{grid-template-columns:repeat(2,1fr)}.rab-blnpop .rbp-in{left:8px;right:8px;width:auto;max-width:none}}
+@media (min-width:641px){.rab-blnpop{position:relative}.rab-blnpop .rbp-in{left:0;max-width:min(420px,70vw)}}
+@media (max-width:640px){.rab-blnpop{position:static}}
+
+/* Rekap petugas (pop up, hanya lihat) */
+.rrk td{vertical-align:top}
+.rrk th:first-child{width:36px}
+.rrk tr.rrk-g td{border-top:2px solid var(--line)}
+.rrk td[rowspan]{background:var(--ro)}
+.rrk{user-select:text}
+.rrk-sub{margin:0;padding-left:18px;display:grid;gap:3px}
+.rrk-h{font-weight:600;margin:14px 0 6px}

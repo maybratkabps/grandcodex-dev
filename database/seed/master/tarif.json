@@ -1,0 +1,67 @@
+[
+ {
+  "grup": "MOBIL 2026",
+  "nama": "MAYBRAT-SORSEL",
+  "nilai": 500000
+ },
+ {
+  "grup": "MOBIL 2026",
+  "nama": "MAYBRAT-SORONG",
+  "nilai": 600000
+ },
+ {
+  "grup": "MOBIL 2026",
+  "nama": "MAYBRAT-SORONG-SEWA MOBIL",
+  "nilai": 3000000
+ },
+ {
+  "grup": "UHAR 2026",
+  "nama": "UHAR PERJADIN",
+  "nilai": 150000
+ },
+ {
+  "grup": "UHAR 2026",
+  "nama": "UHAR SUPERVISI DALAM KOTA",
+  "nilai": 190000
+ },
+ {
+  "grup": "UHAR 2026",
+  "nama": "UHAR PERJADIN LUAR KOTA",
+  "nilai": 480000
+ },
+ {
+  "grup": "INAP 2026",
+  "nama": "INAP PERJADIN",
+  "nilai": 150000
+ },
+ {
+  "grup": "INAP 2026",
+  "nama": "INAP SUPERVISI DALAM KOTA",
+  "nilai": 180000
+ },
+ {
+  "grup": "TRANSLOK 2026",
+  "nama": "TRANSLOK PELATIHAN/RAPAT",
+  "nilai": 170000
+ },
+ {
+  "grup": "MOBIL BANDARA 2026",
+  "nama": "MANOKWARI",
+  "nilai": 150000
+ },
+ {
+  "grup": "MOBIL BANDARA 2026",
+  "nama": "SORONG KOTA",
+  "nilai": 100000
+ },
+ {
+  "grup": "MOBIL BANDARA 2026",
+  "nama": "SORONG AIMAS",
+  "nilai": 150000
+ },
+ {
+  "grup": "MOBIL BANDARA 2026",
+  "nama": "JAKARTA",
+  "nilai": 250000
+ }
+]

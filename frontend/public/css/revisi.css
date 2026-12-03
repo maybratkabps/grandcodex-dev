@@ -1,0 +1,29 @@
+/* GrandCodex — Anggaran › Permintaan Revisi */
+@media (max-width:760px){
+.c9{grid-column:span 12}
+}
+.c9{grid-column:span 9}
+#revTbl{table-layout:fixed}
+#revTbl select{width:100%;padding:0 6px}
+#revTbl td{vertical-align:top;overflow-wrap:anywhere}
+#revTbl td:nth-child(2){overflow-wrap:normal;white-space:nowrap}
+.rvp{margin-bottom:14px}
+.rvp table{min-width:900px}
+.rvp .rvh td{background:var(--ro);font-weight:600}
+.rvp tr.chg td{background:color-mix(in srgb, var(--warn-soft) 70%, var(--card))}
+.rvp th.grp{text-align:center;border-bottom:1px solid var(--line)}
+.rvp .old{color:var(--muted);text-decoration:line-through}
+.revmode{display:flex;gap:18px;flex-wrap:wrap}
+.revprev-h{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:4px 0 -6px}
+.revprev{-webkit-user-select:none;user-select:none}
+.revprev .rvv{min-height:36px;display:flex;align-items:center;padding:0 10px;border-radius:8px;background:var(--ro);color:var(--muted);font-weight:600;cursor:default;pointer-events:none}
+.revprev .rvv:empty::before{content:"–"}
+.rv-lebih{color:var(--danger);font-weight:600}
+.rv-kurang{color:var(--ok);font-weight:600}
+.rvst{display:flex;gap:4px;align-items:center}
+.rvst .rvb{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--card);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:15px;color:var(--muted)}
+.rvst .rvb.ok.on{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.rvst .rvb.no.on{background:var(--danger-soft);border-color:var(--danger);color:var(--danger)}
+.rvst .rvb:hover{border-color:var(--accent)}
+.rvst .rvs{font-size:12px;margin-left:4px;white-space:nowrap}
+.rvsys{display:flex;gap:14px;flex-wrap:wrap;align-items:center}

@@ -1,0 +1,46 @@
+/* GrandCodex — Surat Tugas › Kolektif */
+.mlist{display:flex;flex-direction:column;gap:10px}
+.mrow{border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;background:var(--card)}
+.mrow:focus-within{border-color:color-mix(in srgb, var(--accent) 55%, var(--line))}
+.mrow.bad{border-left:4px solid var(--warn)}
+.mrow.ok{border-left:4px solid var(--ok)}
+.mhead{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.mhead .mno{font-size:15px}
+.mhead .mno b{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px}
+.mhead .spacer{flex:1}
+.mhead .minfo{font-size:12px;color:var(--muted)}
+.mgrid{display:grid;grid-template-columns:2fr 1fr 1.25fr 1.25fr;gap:8px 12px}
+.mgrid label{font-size:11px;margin-bottom:3px}
+.mgrid .full{grid-column:1 / -1}
+.mgrid .half{grid-column:span 2}
+.mgrid textarea{min-height:36px}
+.mlist .row input[type=date]{width:34px;flex:none}
+.mlist .info{font-size:11px;color:var(--muted);margin-top:2px}
+.mrow .merr{margin-top:8px;font-size:12px;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:6px 10px}
+.mempty{padding:28px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+@media (max-width:900px){
+.mgrid{grid-template-columns:1fr 1fr}
+.mgrid .half{grid-column:1 / -1}
+}
+@media (max-width:560px){
+.mgrid{grid-template-columns:1fr}
+}
+.mtbl input{min-width:90px}
+.mtbl td{padding:4px 5px;border-bottom:0}
+.mtbl tr[data-i] td{border-top:1px solid var(--line)}
+.mtbl .row input[type=date]{width:34px}
+.mtbl .info{font-size:11px;color:var(--muted);margin-top:2px;max-width:240px}
+.mtbl .info.bad{color:var(--danger)}
+.cpick{display:flex;flex-wrap:wrap;gap:4px;align-items:center;border:1px solid var(--line);border-radius:7px;background:var(--field);padding:4px;min-height:36px;cursor:text}
+.cpick:focus-within{outline:2px solid var(--accent);outline-offset:-1px}
+.cpick input{border:0;outline:0;padding:3px 4px;min-width:90px;flex:1;background:transparent}
+.mchip{display:inline-flex;align-items:center;gap:2px;background:var(--accent-soft);border-radius:99px;padding:1px 2px 1px 8px;font-size:12px;white-space:nowrap;max-width:100%}
+.mchip.bad{background:color-mix(in srgb, var(--danger) 15%, var(--card));color:var(--danger)}
+.mchip small{color:var(--muted);font-size:10px;margin-right:2px}
+.mchip button{border:0;background:none;color:var(--muted);cursor:pointer;font-size:14px;line-height:1;padding:0 4px}
+.mchip{border-radius:6px}
+/* ---------- kolektif & daftar ---------- */
+.mrow{border-radius:var(--r-lg);box-shadow:var(--sh-sm);padding:14px 16px 16px}
+.mhead .mno b{border-radius:6px}
+.mgrid label{font-size:12.5px;font-weight:500}
+.mlama{display:grid;grid-template-columns:72px 1fr;gap:6px}

@@ -1,0 +1,16 @@
+{
+  "name": "grandcodex-frontend",
+  "private": true,
+  "description": "Front end GrandCodex: sumber TypeScript di src/, hasil build di public/js/app.js",
+  "scripts": {
+    "build": "tsc -p . && node build.mjs",
+    "check": "tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "jszip": "3.10.1",
+    "xlsx": "0.18.5",
+    "docx-preview": "^0.3.0",
+    "pdfjs-dist": "3.11.174"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "grandcodex",
+  "private": true,
+  "description": "GrandCodex — front end (frontend/), back end (backend/), basis data (database/)",
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "start:wifi": "bash scripts/jalankan-wifi.sh",
+    "build": "npm --prefix frontend run build",
+    "check": "npm --prefix frontend run check"
+  },
+  "engines": { "node": ">=22.13" }
+}

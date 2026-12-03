@@ -1,0 +1,12 @@
+node_modules/
+frontend/out/
+__pycache__/
+database/grandcodex.db
+database/grandcodex.db-wal
+database/grandcodex.db-shm
+database/*.cadangan-*.db
+
+.claude/settings.local.json
+
+# rahasia server (API key Gemini, dll.)
+.env

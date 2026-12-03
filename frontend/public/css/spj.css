@@ -1,0 +1,42 @@
+/* GrandCodex — Arsip › Pemeriksaan SPJ */
+#spjTbl td{vertical-align:top}
+#spjTbl input:not([type=checkbox]),#spjTbl textarea{width:100%;min-width:0}
+#spjTbl .spj-two{display:grid;grid-template-columns:1.3fr 1fr;gap:4px;margin-top:4px}
+#spjTbl td > .spj-two:first-child{margin-top:0}
+#spjTbl .spj-sims{display:grid;gap:8px}
+#spjTbl .spj-sim{display:grid;grid-template-columns:50px minmax(0,1fr);gap:4px 6px;align-items:center}
+#spjTbl .spj-sim .spj-sl{grid-row:span 2;align-self:start;padding-top:8px;font-size:12px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:2px}
+#spjTbl .spj-sim .spj-two{margin-top:0}
+#spjTbl .spj-sl .lnk{font-size:15px;line-height:1;padding:0 2px;color:var(--bad, #dc2626)}
+#spjTbl .spj-addsim{margin-top:6px}
+#spjTbl .spj-c{text-align:center}
+#spjTbl .spj-x{grid-template-columns:minmax(0,1fr) 72px}
+#spjTbl .spj-x input[data-bln]{padding-left:6px;padding-right:6px;text-align:center;font-variant-numeric:tabular-nums}
+#spjTbl td:last-child{padding-left:2px;padding-right:2px}
+#spjTbl .spj-c input{width:18px;height:18px}
+#spjTbl input.bad-in{border-color:var(--bad, #dc2626);color:var(--bad, #dc2626);background:color-mix(in srgb, var(--bad, #dc2626) 8%, transparent)}
+#spjTbl .spj-cek{margin-top:4px;font-size:12px;color:var(--bad, #dc2626);line-height:1.35}
+#spjTbl tr.spj-ok td{background:color-mix(in srgb, var(--ok, #16a34a) 7%, transparent)}
+/* baris surat tugas (induk) + petugasnya */
+#spjTbl tr.spj-st td{background:var(--ro);border-top:2px solid var(--line);padding-top:10px;padding-bottom:10px}
+#spjTbl tr.spj-st.spj-ok td{background:color-mix(in srgb, var(--ok, #16a34a) 12%, var(--ro))}
+#spjTbl .spj-sth{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+#spjTbl .spj-stt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+#spjTbl tr.spj-tutup td{cursor:pointer}
+#spjTbl tr.spj-tutup:hover td{filter:brightness(.98)}
+#spjTbl .spj-nm{font-weight:600;padding-top:8px;line-height:1.3}
+/* layar sempit: setiap baris jadi kartu bertumpuk (tabel tidak menggulir mendatar) */
+@media (max-width:1100px){
+#spjTbl thead{display:none}
+#spjTbl,#spjTbl tbody,#spjTbl tr,#spjTbl td{display:block;width:auto !important}
+#spjTbl tr.spj-st td{display:block}
+#spjTbl tr[data-sid]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;padding:10px 12px;border-top:1px solid var(--line)}
+#spjTbl tr[data-sid] td{padding:0;border:0}
+#spjTbl tr[data-sid] td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--muted);margin-bottom:2px}
+#spjTbl tr[data-sid] td[data-l=Petugas],#spjTbl tr[data-sid] td[data-l=Keterangan]{grid-column:1 / -1}
+#spjTbl tr[data-sid] .spj-c{text-align:left}
+#spjTbl tr[data-sid] td:last-child{grid-column:1 / -1;text-align:right}
+}
+@media (max-width:560px){#spjTbl tr[data-sid]{grid-template-columns:minmax(0,1fr)}}
+#spjTbl .spj-lock{font-size:11px;color:var(--bad, #dc2626);margin-top:2px;line-height:1.2}
+#spjTbl input[data-sf=ok]:disabled{cursor:not-allowed;opacity:.5}

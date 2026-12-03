@@ -1,0 +1,61 @@
+/* GrandCodex — Pop up (dialog) rapi & ringkas: tidak pernah memenuhi layar.
+   Lebar dibatasi (yang lebar pun maks. 960px), tinggi maks. 86% layar; judul & tombol tetap, isi saja yang bergulir.
+   Pratinjau dokumen (#dPrev) dikecualikan — memang memakai layar penuh. Dimuat paling akhir. */
+dialog:not(#dPrev){max-height:min(86vh, 860px);margin:auto;overflow:hidden}
+/* lebar: batas tiap pop up (style max-width di index.html) tetap berlaku; tanpa batas sendiri → maks. 560px; yang sangat lebar dibatasi 1040px */
+dialog:not(#dPrev):not([style*="max-width"]){max-width:min(560px, calc(100vw - 32px))}
+dialog:not(#dPrev):not([style*="width"]):not(.trdlg):not(.pjdlg){width:calc(100vw - 32px)}
+.trdlg,#dHoPrev{max-width:min(1040px, calc(100vw - 32px)) !important}
+dialog:not(#dPrev)[open]{display:flex;flex-direction:column}
+dialog:not(#dPrev) > .dh,dialog:not(#dPrev) > .df{flex:none}
+dialog:not(#dPrev) > .dh{display:flex;align-items:center;gap:10px;line-height:1.3}
+dialog:not(#dPrev) > .db{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain}
+dialog:not(#dPrev) > .df{position:relative;background:inherit}
+/* dialog tanpa bagian .db (isi langsung di dialog): dialog sendiri yang bergulir */
+dialog:not(#dPrev):not(:has(> .db)){overflow:auto}
+/* tabel & daftar di dalam pop up: tidak membuat kotak bergulir di dalam kotak bergulir */
+dialog:not(#dPrev) > .db .tblwrap{max-height:none !important;overflow:visible}
+dialog:not(#dPrev) > .db [style*="max-height"]{max-height:none !important;overflow:visible !important}
+dialog:not(#dPrev) > .db > p:first-child{margin-top:0}
+dialog:not(#dPrev) .df .btn{min-width:96px}
+@media (max-width:640px){
+  dialog:not(#dPrev){max-width:calc(100vw - 16px) !important;width:calc(100vw - 16px) !important;max-height:92vh}
+  dialog:not(#dPrev) .df{justify-content:stretch}
+  dialog:not(#dPrev) .df .btn{flex:1 1 auto}
+}
+/* tabel di pop up: lebar kolom mengikuti isi, judul kolom turun per kata (bukan per huruf) */
+dialog:not(#dPrev) table:not(.cal-grid){table-layout:auto !important}
+dialog:not(#dPrev) th{overflow-wrap:normal !important;word-break:keep-all !important;hyphens:none}
+dialog:not(#dPrev) th:first-child,dialog:not(#dPrev) td:first-child{white-space:nowrap}
+
+/* ---- tulisan pop up selalu di tengah & margin kiri-kanan sama ---- */
+dialog:not(#dPrev)[open]{position:fixed;inset:0;margin:auto}
+dialog:not(#dPrev) > .dh,dialog:not(#dPrev) > .db,dialog:not(#dPrev) > .df{padding-left:24px;padding-right:24px}
+/* bilah gulir tidak menggeser isi ke kiri: ruang gulir disediakan sama di kedua sisi */
+/* judul & tombol di tengah */
+dialog:not(#dPrev) > .dh{justify-content:center;text-align:center;flex-wrap:wrap}
+dialog:not(#dPrev) > .df{justify-content:center}
+/* pop up pesan (tanpa isian / tabel): tulisan di tengah; daftar tetap rata kiri tetapi bloknya di tengah */
+/* rata tengah hanya untuk pop up pesan singkat; pop up lain rata kiri dengan margin 24px yang sama */
+:is(#dRabStErr,#dSaved,#dHoSaved,#dUnsaved) > .db,:is(#dRabStErr,#dSaved,#dHoSaved,#dUnsaved) > form > p{text-align:center}
+dialog:not(#dPrev) > .db :is(ul,ol){text-align:left;margin-left:auto;margin-right:auto;max-width:100%}
+
+/* pop up yang isinya dibungkus <form> (Tambah user, Ganti password, …): aturan yang sama untuk judul, isi & tombol */
+dialog:not(#dPrev)[open] > form{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;margin:0}
+dialog:not(#dPrev) > form > .dh,dialog:not(#dPrev) > form > .df{flex:none}
+dialog:not(#dPrev) > form > .dh,dialog:not(#dPrev) > form > .db,dialog:not(#dPrev) > form > .df{padding-left:24px;padding-right:24px}
+dialog:not(#dPrev) > form > .dh{display:flex;align-items:center;gap:10px;justify-content:center;text-align:center;flex-wrap:wrap}
+dialog:not(#dPrev) > form > .db{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain}
+dialog:not(#dPrev) > form > .df{justify-content:center}
+
+/* ---- margin seragam: semua pop up 24px kiri-kanan (judul, isi, tombol) ---- */
+dialog:not(#dPrev){--dlg-x:24px}
+dialog:not(#dPrev) :is(> .dh, > .db, > .df, > form > .dh, > form > .db, > form > .df){padding-left:var(--dlg-x) !important;padding-right:var(--dlg-x) !important}
+/* bilah gulir tipis, supaya sisi kanan tidak tampak lebih sempit saat isi bergulir */
+dialog:not(#dPrev) :is(> .db, > form > .db){scrollbar-width:thin}
+/* isi form tanpa .db / .df (mis. "Perubahan belum disimpan"): beri margin yang sama, tombol di tengah & boleh turun baris */
+dialog:not(#dPrev) > form > :not(.dh):not(.db):not(.df){margin-left:var(--dlg-x) !important;margin-right:var(--dlg-x) !important}
+dialog:not(#dPrev) > form > .actions{justify-content:center !important;flex-wrap:wrap;gap:8px;margin-bottom:22px !important}
+dialog:not(#dPrev) > form > .actions .btn{min-width:0}
+/* Rincian pajak: margin 24px seperti pop up lain */
+.pjdlg{padding:20px var(--dlg-x,24px) !important}

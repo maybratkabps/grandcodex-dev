@@ -1,0 +1,42 @@
+/* GrandCodex — Surat Tugas › Personal (formulir surat tugas & rincian biaya) */
+.c5{grid-column:span 5}
+@media (max-width:760px){
+.c5{grid-column:span 12}
+}
+.tujbox{display:flex;flex-wrap:wrap;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--field);min-height:42px}
+.tujbox:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.tujbox .chips{display:contents}
+.tujbox .chips:empty::before{content:none}
+.tujbox #kamAdd{flex:none}
+.tujbox #kamPick{flex:1 1 150px;border:0;box-shadow:none;padding:4px;min-width:160px;background:transparent;outline:none}
+.tujtext{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:13px}
+.tujtext b{font-weight:500}
+#h-tujuan{line-height:1.6}
+.lchips{display:contents}
+.person{font-size:12px;color:var(--muted);margin-top:3px;min-height:1em}
+.sumtbl td{padding:8px 10px}
+.sumtbl tr.total td{font-weight:700;font-size:15px;border-top:2px solid var(--ink)}
+table.po td{vertical-align:middle}
+table.po input{width:78px;padding:5px 6px;text-align:right}
+table.po input.w{width:104px}
+table.po input.custom{border-color:var(--warn);background:var(--warn-soft)}
+table.po .pair{display:flex;gap:4px;align-items:center;white-space:nowrap}
+table.po tr.potr td{background:var(--ro)}
+table.po tr.potr input.k{width:100%;text-align:left}
+.alert{border:1px solid var(--danger);background:color-mix(in srgb, var(--danger) 9%, var(--card));color:var(--ink);border-radius:12px;padding:12px 16px;margin-bottom:14px}
+.alert b{color:var(--danger)}
+.person{margin-top:5px;font-size:12.5px}
+table.po input{height:32px;padding:0 8px}
+.tujbox{border-radius:6px;padding:4px 6px;min-height:38px;box-shadow:var(--sh-sm)}
+.tujbox:focus-within{border-color:color-mix(in srgb, var(--accent) 60%, var(--line));box-shadow:0 0 0 3px var(--ring)}
+.tujbox #kamPick{height:28px;box-shadow:none}
+.tujbox #kamPick:focus{box-shadow:none}
+.tujtext input{height:30px;box-shadow:none}
+
+/* Rincian per anggota › Rinci hotel (dengan bukti): satu baris per hotel — nama · malam × tarif · subtotal · hapus */
+#poBody .poh-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}
+#poBody .poh-lbl{width:58px;flex:none;font-size:12.5px;font-weight:600;color:var(--muted)}
+#poBody .poh-row input.poh-nm{flex:1 1 260px;min-width:200px;width:auto;text-align:left}
+#poBody .poh-row input.poh-l{width:80px;flex:none;text-align:right}
+#poBody .poh-row input.poh-n{width:140px;flex:none;text-align:right}
+#poBody .poh-note,#poBody .poh-sub{font-size:12px}

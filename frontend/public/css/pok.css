@@ -1,0 +1,36 @@
+/* GrandCodex — Anggaran › POK */
+.pokyears{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
+.pyc{position:relative;display:grid;gap:2px;padding:8px 30px 8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;min-width:150px}
+.pyc b{font-size:14px}
+.pyc small{font-size:12px;color:var(--muted)}
+.pyc .tag{justify-self:start;font-size:10.5px;padding:0 6px;margin:0}
+.pyc:hover{background:var(--ro)}
+.pyc.on{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 1px var(--accent) inset;cursor:default}
+.pyc .x{position:absolute;top:4px;right:6px;border:0;background:none;color:var(--muted);font-size:16px;cursor:pointer;line-height:1}
+.pyc .x:hover{color:var(--bad, #dc2626)}
+#pokMeta{white-space:normal;display:inline-block;max-width:100%;line-height:1.4}
+@media (max-width:640px){
+.pokimp select{flex:1 1 100%}
+.pyc{flex:1 1 100%}
+}
+#pokImpBtn.off{opacity:.5}
+.pokimp{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}
+.pokimp .stepn{width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:600;flex:none}
+#tPok tr.pk{cursor:pointer}
+/* layout Rincian Kertas Kerja Satker */
+#tPok.rkks th{font-size:11.5px;letter-spacing:.02em;text-align:left;vertical-align:middle}
+#tPok.rkks th.c{text-align:center}
+#tPok.rkks th.num{text-align:right}
+#tPok.rkks tr.rk-no th{font-weight:400;color:var(--muted);text-align:center;font-size:11px;padding-top:2px;padding-bottom:4px}
+#tPok.rkks td{vertical-align:top}
+#tPok.rkks .rk-k{white-space:nowrap;font-variant-numeric:tabular-nums}
+#tPok.rkks td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+#tPok.rkks tr.rk td{font-weight:600}
+#tPok.rkks tr.rk0 td{background:var(--accent-soft);color:var(--accent)}
+#tPok.rkks tr.rk1 td{background:var(--ro)}
+#tPok.rkks tr.rk2 .rk-u{padding-left:14px}
+#tPok.rkks tr.rk3 .rk-k,#tPok.rkks tr.rk3 .rk-u{padding-left:22px;font-weight:500}
+#tPok.rkks tr.rk4 .rk-k,#tPok.rkks tr.rk4 .rk-u{padding-left:30px;font-weight:500;color:var(--muted)}
+#tPok.rkks tr.rk-ak .rk-k,#tPok.rkks tr.rk-ak .rk-u{padding-left:38px}
+#tPok.rkks tr.rk-d td{background:transparent;font-size:12.5px;color:var(--ink)}
+#tPok.rkks tr.rk-d .rk-u{padding-left:54px}

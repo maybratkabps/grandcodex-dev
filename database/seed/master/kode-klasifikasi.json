@@ -1,0 +1,3165 @@
+{
+ "groups": {
+  "PS": "Perumusan Kebijakan Di Bidang Statistik Meliputi: Metedologi Dan Informasi Statistik, Statistik Sosial, Statistik Produksi, Statistik Distribusi Dan Jasa, Neraca Dan Analisa Statistik",
+  "SS": "Sensus Penduduk, Sensus Pertanian Dan Sensus Ekonomi",
+  "VS": "Survei",
+  "KS": "Konsolidasi Data Statistik",
+  "ES": "Evaluasi Dan Pelaporan Sensus, Survei Dan Konsolidasi Data",
+  "PR": "Perencanaan",
+  "HK": "Hukum",
+  "OT": "Organisasi Dan Tata Laksana",
+  "HM": "Hubungan Masyarakat",
+  "KA": "Kearsipan",
+  "RT": "Kerumahtanggaan",
+  "PL": "Perlengkapan",
+  "DL": "Pendidikan Dan Latihan",
+  "PK": "Kepustakaan",
+  "IF": "Informatika",
+  "PW": "Pengawasan",
+  "TS": "Transformasi Statistik",
+  "KP": "Kepegawaian",
+  "KU": "Keuangan"
+ },
+ "codes": [
+  {
+   "k": "PS.000",
+   "l": 0,
+   "d": "Pengkajian dan Pengusulan Kebijakan"
+  },
+  {
+   "k": "PS.100",
+   "l": 0,
+   "d": "Penyiapan Kebijakan"
+  },
+  {
+   "k": "PS.200",
+   "l": 0,
+   "d": "Masukan dan Dukungan dalam Penyusunan Kebijakan"
+  },
+  {
+   "k": "PS.300",
+   "l": 0,
+   "d": "Pengembangan Desain dan Standardisasi"
+  },
+  {
+   "k": "PS.400",
+   "l": 0,
+   "d": "Penetapan Norma, Standar,Prosedur dan Kriteria (NSPK)"
+  },
+  {
+   "k": "SS.000",
+   "l": 0,
+   "d": "Perencanaan"
+  },
+  {
+   "k": "SS.010",
+   "l": 1,
+   "d": "Master Plan dan Network Planing"
+  },
+  {
+   "k": "SS.020",
+   "l": 1,
+   "d": "Perumusan dan Penyusunan Bahan"
+  },
+  {
+   "k": "SS.021",
+   "l": 2,
+   "d": "Penyiapan bahan penyusunan rancangan sensus"
+  },
+  {
+   "k": "SS.022",
+   "l": 2,
+   "d": "Penyusunan metode pencacahan sensus"
+  },
+  {
+   "k": "SS.023",
+   "l": 2,
+   "d": "Penentuan volume sensus"
+  },
+  {
+   "k": "SS.024",
+   "l": 2,
+   "d": "Penyusunan desain penarikan sampel"
+  },
+  {
+   "k": "SS.025",
+   "l": 2,
+   "d": "Penyusunan Kerangka sampel"
+  },
+  {
+   "k": "SS.030",
+   "l": 1,
+   "d": "Studi pendahuluan (desk study)"
+  },
+  {
+   "k": "SS.100",
+   "l": 0,
+   "d": "Persiapan Sensus"
+  },
+  {
+   "k": "SS.110",
+   "l": 1,
+   "d": "Rancangan Organisasi"
+  },
+  {
+   "k": "SS.120",
+   "l": 1,
+   "d": "Penyusunan Kuesioner"
+  },
+  {
+   "k": "SS.130",
+   "l": 1,
+   "d": "Penyusunan konsep dan definisi"
+  },
+  {
+   "k": "SS.140",
+   "l": 1,
+   "d": "Penyusunan metodologi (organisasi, lapangan, ukuran statistik)"
+  },
+  {
+   "k": "SS.150",
+   "l": 1,
+   "d": "Penyusunan buku pedoman (Pencacahan, pengawasan, pengolahan)"
+  },
+  {
+   "k": "SS.160",
+   "l": 1,
+   "d": "Penyusunan Peta wilayah kerja dan muatan peta wilayah"
+  },
+  {
+   "k": "SS.170",
+   "l": 1,
+   "d": "Penyusunan pedoman sosialisasi"
+  },
+  {
+   "k": "SS.180",
+   "l": 1,
+   "d": "Penyusunan program pengolahan (rule validasi pemeriksaan entri tabulasi)"
+  },
+  {
+   "k": "SS.190",
+   "l": 1,
+   "d": "Koordinasi Intern/Ekstern"
+  },
+  {
+   "k": "SS.200",
+   "l": 0,
+   "d": "Pelatihan/Ujicoba"
+  },
+  {
+   "k": "SS.210",
+   "l": 1,
+   "d": "Pelatihan Instruktur"
+  },
+  {
+   "k": "SS.220",
+   "l": 1,
+   "d": "Pelatihan Petugas"
+  },
+  {
+   "k": "SS.230",
+   "l": 1,
+   "d": "Pelatihan Petugas Pengolahan"
+  },
+  {
+   "k": "SS.240",
+   "l": 1,
+   "d": "Perancangan Tabel"
+  },
+  {
+   "k": "SS.250",
+   "l": 1,
+   "d": "Pelaksanaan Ujicoba kuesioner sensus (meliputi reliabilitas kuesioner dan sistem pengolahan)"
+  },
+  {
+   "k": "SS.260",
+   "l": 1,
+   "d": "Pelaksanaan Ujicoba Metodologi sensus (meliputi ujicoba pelaksanaan pencacahan, organisasi dan jumlah sampel)"
+  },
+  {
+   "k": "SS.300",
+   "l": 0,
+   "d": "Pelaksanaan Lapangan"
+  },
+  {
+   "k": "SS.310",
+   "l": 1,
+   "d": "Listing"
+  },
+  {
+   "k": "SS.320",
+   "l": 1,
+   "d": "Pemilihan sampel"
+  },
+  {
+   "k": "SS.330",
+   "l": 1,
+   "d": "Pengumpulan data"
+  },
+  {
+   "k": "SS.340",
+   "l": 1,
+   "d": "Pemeriksaan data"
+  },
+  {
+   "k": "SS.350",
+   "l": 1,
+   "d": "Pengawasan lapangan"
+  },
+  {
+   "k": "SS.360",
+   "l": 1,
+   "d": "Mentoring kualitas"
+  },
+  {
+   "k": "SS.400",
+   "l": 0,
+   "d": "Pengolahan"
+  },
+  {
+   "k": "SS.410",
+   "l": 1,
+   "d": "Pengolahan dokumen (penerimaan/pengiriman, pengelompokkan/batching)"
+  },
+  {
+   "k": "SS.420",
+   "l": 1,
+   "d": "Pemeriksaan dokumen dan pengkodean (editing/coding)"
+  },
+  {
+   "k": "SS.430",
+   "l": 1,
+   "d": "Perekaman data (entri/scanner)"
+  },
+  {
+   "k": "SS.440",
+   "l": 1,
+   "d": "Tabulasi data"
+  },
+  {
+   "k": "SS.450",
+   "l": 1,
+   "d": "Pemeriksaan Tabulasi"
+  },
+  {
+   "k": "SS.460",
+   "l": 1,
+   "d": "Laporan Konsistensi tabulasi"
+  },
+  {
+   "k": "SS.500",
+   "l": 0,
+   "d": "Analisis Dan Penyajian Hasil Sensus"
+  },
+  {
+   "k": "SS.510",
+   "l": 0,
+   "d": "510"
+  },
+  {
+   "k": "SS.520",
+   "l": 0,
+   "d": "520"
+  },
+  {
+   "k": "SS.530",
+   "l": 0,
+   "d": "530"
+  },
+  {
+   "k": "SS.540",
+   "l": 0,
+   "d": "540"
+  },
+  {
+   "k": "SS.550",
+   "l": 0,
+   "d": "550"
+  },
+  {
+   "k": "SS.560",
+   "l": 0,
+   "d": "560"
+  },
+  {
+   "k": "SS.600",
+   "l": 0,
+   "d": "Diseminasi Hasil Sensus"
+  },
+  {
+   "k": "SS.610",
+   "l": 0,
+   "d": "610"
+  },
+  {
+   "k": "SS.620",
+   "l": 0,
+   "d": "620"
+  },
+  {
+   "k": "SS.630",
+   "l": 0,
+   "d": "630"
+  },
+  {
+   "k": "VS.000",
+   "l": 0,
+   "d": "Perencanaan"
+  },
+  {
+   "k": "VS.010",
+   "l": 1,
+   "d": "Master Plan dan Network planing"
+  },
+  {
+   "k": "VS.020",
+   "l": 1,
+   "d": "Perumusan dan Penyusunan bahan"
+  },
+  {
+   "k": "VS.021",
+   "l": 2,
+   "d": "Penyiapan bahan penyusunan rancangan survei"
+  },
+  {
+   "k": "VS.022",
+   "l": 2,
+   "d": "Penyusunan metode pencacahan survei"
+  },
+  {
+   "k": "VS.023",
+   "l": 2,
+   "d": "Penentuan volume survei"
+  },
+  {
+   "k": "VS.024",
+   "l": 2,
+   "d": "Penyusunan desain penarikan sampel"
+  },
+  {
+   "k": "VS.025",
+   "l": 2,
+   "d": "Penyusunan kerangka sampel"
+  },
+  {
+   "k": "VS.030",
+   "l": 1,
+   "d": "Studi pendahuluan (desk study)"
+  },
+  {
+   "k": "VS.100",
+   "l": 0,
+   "d": "Persiapan Survei"
+  },
+  {
+   "k": "VS.110",
+   "l": 1,
+   "d": "Rancangan Organisasi"
+  },
+  {
+   "k": "VS.120",
+   "l": 1,
+   "d": "Penyusunan Kuesioner"
+  },
+  {
+   "k": "VS.130",
+   "l": 1,
+   "d": "Penyusunan konsep dan definisi"
+  },
+  {
+   "k": "VS.140",
+   "l": 1,
+   "d": "Penyusunan metodologi (organisasi, lapangan, ukuran statistik)"
+  },
+  {
+   "k": "VS.150",
+   "l": 1,
+   "d": "Penyusunan buku pedoman (Pencacahan, pengawasan, pengolahan)"
+  },
+  {
+   "k": "VS.160",
+   "l": 1,
+   "d": "Penyusunan Peta wilayah kerja dan muatan peta wilayah"
+  },
+  {
+   "k": "VS.170",
+   "l": 1,
+   "d": "Penyusunan pedoman sosialisasi"
+  },
+  {
+   "k": "VS.180",
+   "l": 1,
+   "d": "Penyusunan program pengolahan (rule validasi pemeriksaan entri tabulasi)"
+  },
+  {
+   "k": "VS.190",
+   "l": 1,
+   "d": "Koordinasi Intern/Ekstern"
+  },
+  {
+   "k": "VS.200",
+   "l": 0,
+   "d": "Pelatihan/Ujicoba"
+  },
+  {
+   "k": "VS.210",
+   "l": 1,
+   "d": "Pelatihan Instruktur"
+  },
+  {
+   "k": "VS.220",
+   "l": 1,
+   "d": "Pelatihan Petugas"
+  },
+  {
+   "k": "VS.230",
+   "l": 1,
+   "d": "Pelatihan Petugas Pengolahan"
+  },
+  {
+   "k": "VS.240",
+   "l": 1,
+   "d": "Perancangan Tabel"
+  },
+  {
+   "k": "VS.250",
+   "l": 1,
+   "d": "Pelaksanaan Ujicoba kuesioner sensus (meliputi reliabilitas kuesioner dan sistem pengolahan)"
+  },
+  {
+   "k": "VS.260",
+   "l": 1,
+   "d": "Pelaksanaan Ujicoba Metodologi sensus (meliputi ujicoba pelaksanaan pencacahan, organisasi dan jumlah sampel)"
+  },
+  {
+   "k": "VS.300",
+   "l": 0,
+   "d": "Pelaksanaan Lapangan"
+  },
+  {
+   "k": "VS.310",
+   "l": 1,
+   "d": "Listing"
+  },
+  {
+   "k": "VS.320",
+   "l": 1,
+   "d": "Pemilihan sampel"
+  },
+  {
+   "k": "VS.330",
+   "l": 1,
+   "d": "Pengumpulan data"
+  },
+  {
+   "k": "VS.340",
+   "l": 1,
+   "d": "Pemeriksaan data"
+  },
+  {
+   "k": "VS.350",
+   "l": 1,
+   "d": "Pengawasan lapangan"
+  },
+  {
+   "k": "VS.360",
+   "l": 1,
+   "d": "Mentoring kualitas"
+  },
+  {
+   "k": "VS.400",
+   "l": 0,
+   "d": "Pengolahan"
+  },
+  {
+   "k": "VS.410",
+   "l": 1,
+   "d": "Pengolahan dokumen (penerimaan/pengiriman, pengelompokkan/batching)"
+  },
+  {
+   "k": "VS.420",
+   "l": 1,
+   "d": "Pemeriksaan dokumen dan pengkodean (editing/coding)"
+  },
+  {
+   "k": "VS.430",
+   "l": 1,
+   "d": "Perekaman data (entri/scanner)"
+  },
+  {
+   "k": "VS.440",
+   "l": 1,
+   "d": "Tabulasi data"
+  },
+  {
+   "k": "VS.450",
+   "l": 1,
+   "d": "Pemeriksaan Tabulasi"
+  },
+  {
+   "k": "VS.460",
+   "l": 1,
+   "d": "Laporan Konsistensi tabulasi"
+  },
+  {
+   "k": "VS.500",
+   "l": 0,
+   "d": "Analisis Dan Penyajian Hasil Survei"
+  },
+  {
+   "k": "VS.510",
+   "l": 1,
+   "d": "Pembahasan angka hasil pengolahan"
+  },
+  {
+   "k": "VS.520",
+   "l": 1,
+   "d": "Penyusunan angka sementara"
+  },
+  {
+   "k": "VS.530",
+   "l": 1,
+   "d": "Penyusunan angka proyeksi/ramalan"
+  },
+  {
+   "k": "VS.540",
+   "l": 1,
+   "d": "Penyusunan angka tetap"
+  },
+  {
+   "k": "VS.550",
+   "l": 1,
+   "d": "Penyusunan/Pembahasan Draft publikasi"
+  },
+  {
+   "k": "VS.560",
+   "l": 1,
+   "d": "Analisis data survei"
+  },
+  {
+   "k": "VS.570",
+   "l": 1,
+   "d": "Penyusunan diseminasi hasil survei"
+  },
+  {
+   "k": "VS.600",
+   "l": 0,
+   "d": "Diseminasi Hasil Survei"
+  },
+  {
+   "k": "VS.610",
+   "l": 1,
+   "d": "Penyusun bahan diseminasi"
+  },
+  {
+   "k": "VS.620",
+   "l": 1,
+   "d": "Sosialisasi hasil sensus melalui berbagai media"
+  },
+  {
+   "k": "VS.630",
+   "l": 1,
+   "d": "Layanan promosi statistik"
+  },
+  {
+   "k": "KS.000",
+   "l": 0,
+   "d": "Kompilasi Data"
+  },
+  {
+   "k": "KS.100",
+   "l": 0,
+   "d": "Analisis Data"
+  },
+  {
+   "k": "KS.200",
+   "l": 0,
+   "d": "Penyusunan Publikasi"
+  },
+  {
+   "k": "KU.000",
+   "l": 0,
+   "d": "Pelaksanaan Anggaran"
+  },
+  {
+   "k": "KU.010",
+   "l": 1,
+   "d": "Ketentuan/peraturan menteri keuangan menyangkut pelaksanaan dan penatausahaan"
+  },
+  {
+   "k": "KU.100",
+   "l": 0,
+   "d": "Realisasi Pendapatan/Penerimanaan Negara"
+  },
+  {
+   "k": "KU.110",
+   "l": 1,
+   "d": "Surat setoran pajak (SSP)"
+  },
+  {
+   "k": "KU.120",
+   "l": 1,
+   "d": "Surat setoran bukan pajak (SSBP)"
+  },
+  {
+   "k": "KU.130",
+   "l": 1,
+   "d": "Bukti penerimaan bukan pajak (PNBP)"
+  },
+  {
+   "k": "KU.140",
+   "l": 1,
+   "d": "Dana bagi hasil yang bersumber dari pajak"
+  },
+  {
+   "k": "KU.141",
+   "l": 2,
+   "d": "Pajak bumi bangunan"
+  },
+  {
+   "k": "KU.142",
+   "l": 2,
+   "d": "Bca perolehan hal atas tanah dan bangunan"
+  },
+  {
+   "k": "KU.143",
+   "l": 2,
+   "d": "Pajak penghasilan (PPH) pasal 21, 25 dan 29"
+  },
+  {
+   "k": "KU.150",
+   "l": 1,
+   "d": "Bukti setoran sisa anggaran lebih atau bukti setor pengembalian belanja (SSPB)"
+  },
+  {
+   "k": "KU.160",
+   "l": 1,
+   "d": "Bunga dan /atau jasa giro pada bank"
+  },
+  {
+   "k": "KU.170",
+   "l": 1,
+   "d": "Piutang Negara"
+  },
+  {
+   "k": "KU.180",
+   "l": 1,
+   "d": "Pengelolaan investasi dan penyertaan modal"
+  },
+  {
+   "k": "KU.200",
+   "l": 0,
+   "d": "Pengolahan Perbendaharaan"
+  },
+  {
+   "k": "KU.210",
+   "l": 1,
+   "d": "Pejabat penguji dan penandatanganan SPM"
+  },
+  {
+   "k": "KU.220",
+   "l": 1,
+   "d": "Bendahara penerimaan"
+  },
+  {
+   "k": "KU.230",
+   "l": 1,
+   "d": "Bendahara Pengeluaran"
+  },
+  {
+   "k": "KU.240",
+   "l": 1,
+   "d": "Kartu pengawasan pembayaran penghasilan pegawai (KP4)"
+  },
+  {
+   "k": "KU.250",
+   "l": 1,
+   "d": "Pengembalian belanja"
+  },
+  {
+   "k": "KU.260",
+   "l": 1,
+   "d": "Pembukuan anggaran"
+  },
+  {
+   "k": "KU.261",
+   "l": 2,
+   "d": "Buku Kas umum (BKU)"
+  },
+  {
+   "k": "KU.262",
+   "l": 2,
+   "d": "Buku kas pembantu"
+  },
+  {
+   "k": "KU.263",
+   "l": 2,
+   "d": "kartu realisasi anggaran dan pengawasan realisasi anggaran"
+  },
+  {
+   "k": "KU.270",
+   "l": 1,
+   "d": "Berita acara pemeriksaan kas"
+  },
+  {
+   "k": "KU.280",
+   "l": 1,
+   "d": "Daftar gaji/kartu gaji"
+  },
+  {
+   "k": "KU.300",
+   "l": 0,
+   "d": "Pengeluaran Anggaran"
+  },
+  {
+   "k": "KU.310",
+   "l": 1,
+   "d": "Belanja Bahan"
+  },
+  {
+   "k": "KU.320",
+   "l": 1,
+   "d": "Belanja barang"
+  },
+  {
+   "k": "KU.330",
+   "l": 1,
+   "d": "Belanja jasa (konsultan, profesi)"
+  },
+  {
+   "k": "KU.340",
+   "l": 1,
+   "d": "Belanja perjalanan"
+  },
+  {
+   "k": "KU.350",
+   "l": 1,
+   "d": "Belanja pegawai"
+  },
+  {
+   "k": "KU.360",
+   "l": 1,
+   "d": "Belanja paket meeting dalam kota"
+  },
+  {
+   "k": "KU.370",
+   "l": 1,
+   "d": "Belanja paket meeting luar kota"
+  },
+  {
+   "k": "KU.380",
+   "l": 1,
+   "d": "Belanja akun kombinasi"
+  },
+  {
+   "k": "KU.400",
+   "l": 0,
+   "d": "Verifikasi Anggaran"
+  },
+  {
+   "k": "KU.410",
+   "l": 1,
+   "d": "Surat permintaan pembayaran (SPP) beserta lampiran"
+  },
+  {
+   "k": "KU.420",
+   "l": 1,
+   "d": "Surat perintah membayar (SPM), Surat perintah pencairan dana (SP2D)"
+  },
+  {
+   "k": "KU.500",
+   "l": 0,
+   "d": "Pelaporan"
+  },
+  {
+   "k": "KU.510",
+   "l": 1,
+   "d": "Akuntansi keuangan"
+  },
+  {
+   "k": "KU.511",
+   "l": 2,
+   "d": "Berita Acara pemeriksaan kas"
+  },
+  {
+   "k": "KU.512",
+   "l": 2,
+   "d": "Kas/register penutupan kas"
+  },
+  {
+   "k": "KU.513",
+   "l": 2,
+   "d": "Laporan pendapatan negara"
+  },
+  {
+   "k": "KU.514",
+   "l": 2,
+   "d": "Arsip data komputer (ADK)"
+  },
+  {
+   "k": "KU.520",
+   "l": 1,
+   "d": "Pengumpulan, pemantauan, evaluasi dan laporan keuangan"
+  },
+  {
+   "k": "KU.521",
+   "l": 2,
+   "d": "Keadaan kredit anggaran (LKKA) bulanan/triwulan/semesteran"
+  },
+  {
+   "k": "KU.530",
+   "l": 1,
+   "d": "Rekonsiliasi data laporan keuangan"
+  },
+  {
+   "k": "KU.600",
+   "l": 0,
+   "d": "Bantuan Pinjaman Luar Negeri"
+  },
+  {
+   "k": "KU.610",
+   "l": 1,
+   "d": "Permohonan pinjaman luar negeri (blue book)"
+  },
+  {
+   "k": "KU.620",
+   "l": 1,
+   "d": "Dokumen kesanggupan negara donor (gray book)"
+  },
+  {
+   "k": "KU.630",
+   "l": 1,
+   "d": "Memorandum of understand (MOU) dan dokumen sejenisnya"
+  },
+  {
+   "k": "KU.640",
+   "l": 1,
+   "d": "Loan agreement pinjaman/hibah luar negeri (PHLN), legal opinion, surat-menyurat dengan lender, konsultan"
+  },
+  {
+   "k": "KU.650",
+   "l": 1,
+   "d": "Alokasi dan relokasi penggunaan dana pinjaman/hibah luar negeri"
+  },
+  {
+   "k": "KU.660",
+   "l": 1,
+   "d": "Penarikan dana bantuan luar negeri (BLN)"
+  },
+  {
+   "k": "KU.661",
+   "l": 2,
+   "d": "Aplikasi penarikan dana bantuan luar negeri (BLN) berikut lampiran nya:"
+  },
+  {
+   "k": "KU.662",
+   "l": 2,
+   "d": "Otorisasi penarikan dana (payment advice)"
+  },
+  {
+   "k": "KU.663",
+   "l": 2,
+   "d": "Replenisment (permintaan penarikan dana dari negara donor) meliputi :"
+  },
+  {
+   "k": "KU.670",
+   "l": 1,
+   "d": "Realisasi Pencairan dana bantuan luar negeri:"
+  },
+  {
+   "k": "KU.680",
+   "l": 1,
+   "d": "Ketentuan/peraturan yang menyangkut bantuan/pinjaman luar negeri"
+  },
+  {
+   "k": "KU.690",
+   "l": 1,
+   "d": "Laporan-laporan pelaksanaan bantuan/pinjaman luar negeri"
+  },
+  {
+   "k": "KU.691",
+   "l": 2,
+   "d": "Staff appraisal report"
+  },
+  {
+   "k": "KU.692",
+   "l": 2,
+   "d": "Report/Laporan yang terdiri dari:"
+  },
+  {
+   "k": "KU.693",
+   "l": 2,
+   "d": "Laporan Hutang Negara:"
+  },
+  {
+   "k": "KU.694",
+   "l": 2,
+   "d": "Completion report/Annual report"
+  },
+  {
+   "k": "KU.700",
+   "l": 0,
+   "d": "Pengolahan Apbn/Dana Pinjaman/Hibah Luar Negeri (Phln)"
+  },
+  {
+   "k": "KU.710",
+   "l": 1,
+   "d": "Keputusan kepala BPS tentang penetapan:"
+  },
+  {
+   "k": "KU.711",
+   "l": 2,
+   "d": "Kuasa pengguna anggaran (KPA), pejabat pembuat komitmen (PPK);"
+  },
+  {
+   "k": "KU.712",
+   "l": 2,
+   "d": "Pejabat pembuat daftar gaji;"
+  },
+  {
+   "k": "KU.713",
+   "l": 2,
+   "d": "Penandatangan SPM;"
+  },
+  {
+   "k": "KU.714",
+   "l": 2,
+   "d": "Bendahara penerima/pengeluaran, pengelola barang"
+  },
+  {
+   "k": "KU.800",
+   "l": 0,
+   "d": "Sistem Akuntansi Instansi (Sai)"
+  },
+  {
+   "k": "KU.810",
+   "l": 1,
+   "d": "Manual implementasi sistem akuntansi instansi (SAI)"
+  },
+  {
+   "k": "KU.820",
+   "l": 1,
+   "d": "Arsip data komputer dan berita acara rekonsiliasi"
+  },
+  {
+   "k": "KU.830",
+   "l": 1,
+   "d": "a. Daftar Transaksi (DT), Pengeluaran (PK), Penerimaan (PN)"
+  },
+  {
+   "k": "KU.840",
+   "l": 1,
+   "d": "Listing (Daftar rekaman penerimaan) buku temuan dan tindakan lain (SAI)"
+  },
+  {
+   "k": "KU.850",
+   "l": 1,
+   "d": "Laporan Realisasi Bulanan SAI"
+  },
+  {
+   "k": "KU.860",
+   "l": 1,
+   "d": "Laporan Realisasi Triwulan SAI dari Unit akuntansi wilayah (UAW) dan Gabungan semua UAW/Unit akuntansi kantor pusat instansi (UAKPI)"
+  },
+  {
+   "k": "KU.900",
+   "l": 0,
+   "d": "Pertanggungjawaban Keuangan Negara"
+  },
+  {
+   "k": "KU.910",
+   "l": 1,
+   "d": "Laporan hasil pemeriksaan atas laporan keuangan oleh BPK RI"
+  },
+  {
+   "k": "KU.920",
+   "l": 1,
+   "d": "Hasil pengawasan dan pemeriksaan internal"
+  },
+  {
+   "k": "KU.930",
+   "l": 1,
+   "d": "Laporan aparat pemeriksaan fungsional :"
+  },
+  {
+   "k": "KU.931",
+   "l": 2,
+   "d": "Laporan hasil pemeriksaan (LHP)"
+  },
+  {
+   "k": "KU.932",
+   "l": 2,
+   "d": "Memorandum hasil pemeriksaan (MHP)"
+  },
+  {
+   "k": "KU.933",
+   "l": 2,
+   "d": "Tindak lanjut/tanggapan LHP"
+  },
+  {
+   "k": "KU.940",
+   "l": 1,
+   "d": "Dokumentasi penyelesaian keuangan negara :"
+  },
+  {
+   "k": "KU.941",
+   "l": 2,
+   "d": "Tuntutan perbendaharaan"
+  },
+  {
+   "k": "KU.942",
+   "l": 2,
+   "d": "Tuntutan Ganti rugi"
+  },
+  {
+   "k": "KP.000",
+   "l": 0,
+   "d": "Formasi Pegawai"
+  },
+  {
+   "k": "KP.010",
+   "l": 1,
+   "d": "Usulan dari unit kerja"
+  },
+  {
+   "k": "KP.020",
+   "l": 1,
+   "d": "Usulan permintaan formasi kepada menpan dan kepala BKN"
+  },
+  {
+   "k": "KP.030",
+   "l": 1,
+   "d": "Persetujuan menpan"
+  },
+  {
+   "k": "KP.040",
+   "l": 1,
+   "d": "Penetapan formasi"
+  },
+  {
+   "k": "KP.050",
+   "l": 1,
+   "d": "penetapan formasi khusus"
+  },
+  {
+   "k": "KP.100",
+   "l": 0,
+   "d": "Pengadaan Dan Pengangkatan Pegawai"
+  },
+  {
+   "k": "KP.110",
+   "l": 1,
+   "d": "Proses permintaan pegawai:"
+  },
+  {
+   "k": "KP.111",
+   "l": 2,
+   "d": "Pengumuman"
+  },
+  {
+   "k": "KP.112",
+   "l": 2,
+   "d": "Seleksi Administrasi"
+  },
+  {
+   "k": "KP.113",
+   "l": 2,
+   "d": "Pemanggilan peserta tes"
+  },
+  {
+   "k": "KP.114",
+   "l": 2,
+   "d": "Pelaksanaan ujian (tertulis, psikotes, wawancara)"
+  },
+  {
+   "k": "KP.115",
+   "l": 2,
+   "d": "Keputusan hasil ujian"
+  },
+  {
+   "k": "KP.120",
+   "l": 1,
+   "d": "Penetapan pengumuman kelulusan"
+  },
+  {
+   "k": "KP.130",
+   "l": 1,
+   "d": "Berkas lamaran yang tidak diterima"
+  },
+  {
+   "k": "KP.140",
+   "l": 1,
+   "d": "Nota usul dan kelengkapan penetapan NIP"
+  },
+  {
+   "k": "KP.150",
+   "l": 1,
+   "d": "Nota usul pengangkatan CPNS menjadi PNS"
+  },
+  {
+   "k": "KP.160",
+   "l": 1,
+   "d": "Nota usul pengangkatan CPNS menjadi PNS Lebih 2 tahun"
+  },
+  {
+   "k": "KP.170",
+   "l": 1,
+   "d": "SK CPNS/PNS Kolektif"
+  },
+  {
+   "k": "KP.200",
+   "l": 0,
+   "d": "Berkas Pegawai Tidak Tetap/Mitra Statistik"
+  },
+  {
+   "k": "KP.300",
+   "l": 0,
+   "d": "Pembinaan Karir Pegawai"
+  },
+  {
+   "k": "KP.310",
+   "l": 1,
+   "d": "Diklat kursus/tugas belajar/ujian dinas/izin belajar pegawai:"
+  },
+  {
+   "k": "KP.311",
+   "l": 2,
+   "d": "Surat perintah/surat tugas/SK/Surat izin"
+  },
+  {
+   "k": "KP.312",
+   "l": 2,
+   "d": "Laporan kegiatan pengembangan diri"
+  },
+  {
+   "k": "KP.313",
+   "l": 2,
+   "d": "surat tanda tamat pendidikan dan pelatihan"
+  },
+  {
+   "k": "KP.320",
+   "l": 1,
+   "d": "Ujian kompetensi"
+  },
+  {
+   "k": "KP.321",
+   "l": 2,
+   "d": "Assesment tes pegawai"
+  },
+  {
+   "k": "KP.322",
+   "l": 2,
+   "d": "Pemetaan/mapping talent pegawai"
+  },
+  {
+   "k": "KP.330",
+   "l": 1,
+   "d": "Daftar penilaian pelaksanaan pekerjaan (DP3) dan sasaran kinerja pegawai (SKP)"
+  },
+  {
+   "k": "KP.340",
+   "l": 1,
+   "d": "Pakta integritas pegawai"
+  },
+  {
+   "k": "KP.350",
+   "l": 1,
+   "d": "Laporan hasil kekayaan penyelenggaraan negara (LHKPN)"
+  },
+  {
+   "k": "KP.360",
+   "l": 1,
+   "d": "Daftar usul penetapan angka kredit fungsional"
+  },
+  {
+   "k": "KP.370",
+   "l": 1,
+   "d": "Disiplin pegawai:"
+  },
+  {
+   "k": "KP.371",
+   "l": 2,
+   "d": "Daftar hadir"
+  },
+  {
+   "k": "KP.372",
+   "l": 2,
+   "d": "Rekapitulasi Daftar hadir"
+  },
+  {
+   "k": "KP.380",
+   "l": 1,
+   "d": "Berkas Hukuman disiplin"
+  },
+  {
+   "k": "KP.390",
+   "l": 1,
+   "d": "Penghargaan dan tanda jasa (Satya lencana /bintang jasa)"
+  },
+  {
+   "k": "KP.400",
+   "l": 0,
+   "d": "Penyelesaian Pengelolaan Keberatan Pegawai"
+  },
+  {
+   "k": "KP.500",
+   "l": 0,
+   "d": "Mutasi Pegawai"
+  },
+  {
+   "k": "KP.510",
+   "l": 1,
+   "d": "Alih Status, pindah instansi, pindah wilayah kerja, diperbankan, diperkerjakan, penugasan sementara, mutasi antar perwakilan, mutasi ke dan dari perwakilan sementara, mutasi antar unit"
+  },
+  {
+   "k": "KP.520",
+   "l": 1,
+   "d": "Nota Persetujuan / pertimbangan kepala BKN"
+  },
+  {
+   "k": "KP.530",
+   "l": 1,
+   "d": "Mutasi keluarga:"
+  },
+  {
+   "k": "KP.531",
+   "l": 2,
+   "d": "Surat izin pernikahan / perceraian"
+  },
+  {
+   "k": "KP.532",
+   "l": 2,
+   "d": "Surat penolakan izin pernikahan / perceraian"
+  },
+  {
+   "k": "KP.533",
+   "l": 2,
+   "d": "akte nikah/cerai"
+  },
+  {
+   "k": "KP.534",
+   "l": 2,
+   "d": "Surat keterangan meninggal dunia"
+  },
+  {
+   "k": "KP.540",
+   "l": 1,
+   "d": "Usul kenaikan pangkat/golongan /jabatan"
+  },
+  {
+   "k": "KP.550",
+   "l": 1,
+   "d": "Usul Pengangkatan dan pemberhentian dalam jabatan struktural/fungsional"
+  },
+  {
+   "k": "KP.560",
+   "l": 1,
+   "d": "Usul penetapan perubahan data dasar/status /kedudukan hukum pegawai"
+  },
+  {
+   "k": "KP.570",
+   "l": 1,
+   "d": "Peninjauan masa kerja"
+  },
+  {
+   "k": "KP.580",
+   "l": 1,
+   "d": "Berkas Baperjakat"
+  },
+  {
+   "k": "KP.600",
+   "l": 0,
+   "d": "Administrasi Pegawai"
+  },
+  {
+   "k": "KP.610",
+   "l": 1,
+   "d": "Dokumentasi Identitas pegawai :"
+  },
+  {
+   "k": "KP.611",
+   "l": 2,
+   "d": "Usul penetapan karpeg/KPE/karis/karsu"
+  },
+  {
+   "k": "KP.612",
+   "l": 2,
+   "d": "Keanggotaan organisasi profesi/kedinasan"
+  },
+  {
+   "k": "KP.613",
+   "l": 2,
+   "d": "Laporan pajak penghasilan pribadi (LP2P)"
+  },
+  {
+   "k": "KP.614",
+   "l": 2,
+   "d": "Keterangan penerimaan penghasilan pegawai (KP4)"
+  },
+  {
+   "k": "KP.620",
+   "l": 1,
+   "d": "Berkas kepegawaian dan daftar urut kepangkatan (DUK)"
+  },
+  {
+   "k": "KP.630",
+   "l": 1,
+   "d": "Berkas perorangan pegawai negeri sipil :"
+  },
+  {
+   "k": "KP.640",
+   "l": 1,
+   "d": "Berkas perseorangan pejabat negara:"
+  },
+  {
+   "k": "KP.641",
+   "l": 2,
+   "d": "Kepala BPS;"
+  },
+  {
+   "k": "KP.642",
+   "l": 2,
+   "d": "Pejabat negara lain yang ditentukan oleh undang-undang"
+  },
+  {
+   "k": "KP.650",
+   "l": 1,
+   "d": "Surat perintah dinas/surat tugas"
+  },
+  {
+   "k": "KP.660",
+   "l": 1,
+   "d": "Berkas cuti pegawai :"
+  },
+  {
+   "k": "KP.661",
+   "l": 2,
+   "d": "Cuti sakit"
+  },
+  {
+   "k": "KP.662",
+   "l": 2,
+   "d": "Cuti bersalin"
+  },
+  {
+   "k": "KP.663",
+   "l": 2,
+   "d": "Cuti tahunan"
+  },
+  {
+   "k": "KP.664",
+   "l": 2,
+   "d": "Cuti alasan penting"
+  },
+  {
+   "k": "KP.665",
+   "l": 2,
+   "d": "Cuti luar tanggungan negara (CTLN)"
+  },
+  {
+   "k": "KP.700",
+   "l": 0,
+   "d": "Kesejahteraan Pegawai"
+  },
+  {
+   "k": "KP.710",
+   "l": 1,
+   "d": "Berkas tentang layanan tunjangan /gaji"
+  },
+  {
+   "k": "KP.720",
+   "l": 1,
+   "d": "Berkas tentang layanan pemeliharaan kesehatan pegawai"
+  },
+  {
+   "k": "KP.730",
+   "l": 1,
+   "d": "Berkas tentang layanan asuransi pegawai"
+  },
+  {
+   "k": "KP.740",
+   "l": 1,
+   "d": "Berkas tentang layanan bantuan sosial"
+  },
+  {
+   "k": "KP.750",
+   "l": 1,
+   "d": "Berkas tentang layanan olahraga dan rekreasi"
+  },
+  {
+   "k": "KP.760",
+   "l": 1,
+   "d": "Berkas tentang layanan pengurusan jenasah"
+  },
+  {
+   "k": "KP.770",
+   "l": 1,
+   "d": "Berkas tentang layanan organisasi non kedinasan (korpri, dharma wanita, koperasi)"
+  },
+  {
+   "k": "KP.800",
+   "l": 0,
+   "d": "Pemberhentian Pegawai Tanpa Hak Pensiun"
+  },
+  {
+   "k": "KP.900",
+   "l": 0,
+   "d": "Usul Pemberhentian Dan Penetapan Pensiun Pegawai/ Janda/ Duda & Pns Yang Tewas"
+  },
+  {
+   "k": "PR.000",
+   "l": 0,
+   "d": "Pokok-Pokok Kebijakan Dan Strategi Pembangunan"
+  },
+  {
+   "k": "PR.010",
+   "l": 1,
+   "d": "Pengumpulan data"
+  },
+  {
+   "k": "PR.020",
+   "l": 1,
+   "d": "Rencana pembangunan jangka panjang (RPJP)"
+  },
+  {
+   "k": "PR.030",
+   "l": 1,
+   "d": "Rencana pembangunan jangka panjang (RPJP)"
+  },
+  {
+   "k": "PR.040",
+   "l": 1,
+   "d": "Rencana kerja pemerintah (RKP)"
+  },
+  {
+   "k": "PR.050",
+   "l": 1,
+   "d": "Penyelenggaraan musyawarahperencanaan pembangunan (musrenbang)"
+  },
+  {
+   "k": "PR.100",
+   "l": 0,
+   "d": "Penyusunan Rencana"
+  },
+  {
+   "k": "PR.110",
+   "l": 1,
+   "d": "Rencana kegiatan teknis"
+  },
+  {
+   "k": "PR.120",
+   "l": 1,
+   "d": "rencana kegiatan non teknis"
+  },
+  {
+   "k": "PR.130",
+   "l": 1,
+   "d": "keterpaduan rencana teknis dan non teknis"
+  },
+  {
+   "k": "PR.200",
+   "l": 0,
+   "d": "Program Kerja Tahunan"
+  },
+  {
+   "k": "PR.210",
+   "l": 1,
+   "d": "Usulan unit kerja beserta data pendukungnya"
+  },
+  {
+   "k": "PR.220",
+   "l": 1,
+   "d": "Program kerja tahunan unit kerja"
+  },
+  {
+   "k": "PR.230",
+   "l": 1,
+   "d": "Program kerja tahunan Instansi/lembaga"
+  },
+  {
+   "k": "PR.300",
+   "l": 0,
+   "d": "Rencana Anggaran Pendapatan Dan Belanja Negara (Rapbn)"
+  },
+  {
+   "k": "PR.310",
+   "l": 1,
+   "d": "Penyusunan RAPBN"
+  },
+  {
+   "k": "PR.311",
+   "l": 2,
+   "d": "Arah kebijakan umum, Strategi, prioritas dan renstra:"
+  },
+  {
+   "k": "PR.312",
+   "l": 2,
+   "d": "Rencana kerja dan anggaran kementrian/lembaga (RKAKL)"
+  },
+  {
+   "k": "PR.313",
+   "l": 2,
+   "d": "Rencana Satuan anggaran per satuan kerja (SAPSK) Satuan rincian alokasi anggaran (SRAA)"
+  },
+  {
+   "k": "PR.320",
+   "l": 1,
+   "d": "Penyampaian APBN kepada DPR RI"
+  },
+  {
+   "k": "PR.321",
+   "l": 2,
+   "d": "Nota keuangan pemerintahan dan rancangan undang-undang RAPBN:"
+  },
+  {
+   "k": "PR.322",
+   "l": 2,
+   "d": "Pembahasan RAPBN oleh komisi DPR RI"
+  },
+  {
+   "k": "PR.323",
+   "l": 2,
+   "d": "Risalah rapat dengar pendapat dengan DPR RI"
+  },
+  {
+   "k": "PR.324",
+   "l": 2,
+   "d": "Nota jawaban DPR RI"
+  },
+  {
+   "k": "PR.330",
+   "l": 1,
+   "d": "Undang-undang anggaran pendapatan dan belanja negara (APBN) dan rencana pembangunan tahunan (REPETA)"
+  },
+  {
+   "k": "PR.400",
+   "l": 0,
+   "d": "Penyusunan Anggaran Pendapatan Negara (Apbn)"
+  },
+  {
+   "k": "PR.410",
+   "l": 1,
+   "d": "Ketetapan pagu indikatif/pagu sementara"
+  },
+  {
+   "k": "PR.420",
+   "l": 1,
+   "d": "Ketetapan pagu definitif"
+  },
+  {
+   "k": "PR.430",
+   "l": 1,
+   "d": "Rencana kerja anggaran (RKA) lembaga negara dan badan pemerintah (LNBP)"
+  },
+  {
+   "k": "PR.440",
+   "l": 1,
+   "d": "Daftar isian pelaksanaan anggaran (DIPA) dan revisinya"
+  },
+  {
+   "k": "PR.450",
+   "l": 1,
+   "d": "Petunjuk operasional kegiatan (POK) dan revisinya"
+  },
+  {
+   "k": "PR.460",
+   "l": 1,
+   "d": "Petunjuk teknis tat laksana keterpaduan kegiatan dan pengolahan anggaran"
+  },
+  {
+   "k": "PR.470",
+   "l": 1,
+   "d": "Target penerimaan negara bukan pajak"
+  },
+  {
+   "k": "PR.500",
+   "l": 0,
+   "d": "Penyusunan Standar Harga Monotoring Program"
+  },
+  {
+   "k": "PR.510",
+   "l": 1,
+   "d": "Pedoman pengumpulan dan pengolahan data standar harga"
+  },
+  {
+   "k": "PR.520",
+   "l": 1,
+   "d": "Pedoman teknis monitoring program dan kegiatan"
+  },
+  {
+   "k": "PR.530",
+   "l": 1,
+   "d": "Pedoman teknis evaluasi dan pelaporan program"
+  },
+  {
+   "k": "PR.600",
+   "l": 0,
+   "d": "Laporan"
+  },
+  {
+   "k": "PR.610",
+   "l": 1,
+   "d": "Laporan Khusus"
+  },
+  {
+   "k": "PR.611",
+   "l": 2,
+   "d": "Pemantauan prioritas"
+  },
+  {
+   "k": "PR.612",
+   "l": 2,
+   "d": "Laporan pelaksanaan kegiatan atas permintaan eksternal"
+  },
+  {
+   "k": "PR.613",
+   "l": 2,
+   "d": "Laporan atas pelaksanaan kegiatan/program tertentu"
+  },
+  {
+   "k": "PR.614",
+   "l": 2,
+   "d": "Rapat dengar pendapat dengan DPR RI"
+  },
+  {
+   "k": "PR.620",
+   "l": 1,
+   "d": "Laporan progress report"
+  },
+  {
+   "k": "PR.630",
+   "l": 1,
+   "d": "Laporan akuntabilitas kinerja instansi pemerintah (LAKIP)"
+  },
+  {
+   "k": "PR.640",
+   "l": 1,
+   "d": "Laporan berkala (harian, mingguan, bulanan, triwulan, semesteran, tahunan)"
+  },
+  {
+   "k": "PR.700",
+   "l": 0,
+   "d": "Evaluasi Program"
+  },
+  {
+   "k": "PR.710",
+   "l": 1,
+   "d": "Evaluasi program unit kerja"
+  },
+  {
+   "k": "PR.720",
+   "l": 1,
+   "d": "Evaluasi program lembaga/instansi"
+  },
+  {
+   "k": "HK.000",
+   "l": 0,
+   "d": "Program Legislasi"
+  },
+  {
+   "k": "HK.010",
+   "l": 1,
+   "d": "Bahan/Materi Program Legislasi Nasional dan Instansi"
+  },
+  {
+   "k": "HK.020",
+   "l": 1,
+   "d": "Program Legislatif Lembaga/Instansi"
+  },
+  {
+   "k": "HK.100",
+   "l": 0,
+   "d": "Peraturan Pimpinan Lembaga/Instansi"
+  },
+  {
+   "k": "HK.110",
+   "l": 1,
+   "d": "Peraturan Kepala BPS"
+  },
+  {
+   "k": "HK.200",
+   "l": 0,
+   "d": "Keputusan/Ketetapan Pimpinan Lembaga/Instansi"
+  },
+  {
+   "k": "HK.300",
+   "l": 0,
+   "d": "Instruksi Surat Edaran"
+  },
+  {
+   "k": "HK.310",
+   "l": 1,
+   "d": "Instruksi/Surat Edaran Kepala BPS"
+  },
+  {
+   "k": "HK.320",
+   "l": 1,
+   "d": "Instruksi/Surat Edaran Pejabat Tinggi Madya dan Pejabat Tinggi Pratama"
+  },
+  {
+   "k": "HK.400",
+   "l": 0,
+   "d": "Surat Perintah"
+  },
+  {
+   "k": "HK.410",
+   "l": 1,
+   "d": "Surat Perintah Kepala BPS"
+  },
+  {
+   "k": "HK.420",
+   "l": 1,
+   "d": "Surat Perintah Pejabat Madya"
+  },
+  {
+   "k": "HK.430",
+   "l": 1,
+   "d": "Surat Perintah Pejabat Pratama"
+  },
+  {
+   "k": "HK.500",
+   "l": 0,
+   "d": "Pedoman"
+  },
+  {
+   "k": "HK.600",
+   "l": 0,
+   "d": "Nota Kesepahaman"
+  },
+  {
+   "k": "HK.610",
+   "l": 1,
+   "d": "Dalam Negeri"
+  },
+  {
+   "k": "HK.620",
+   "l": 1,
+   "d": "Luar Negeri"
+  },
+  {
+   "k": "HK.700",
+   "l": 0,
+   "d": "Dokumentasi Hukum"
+  },
+  {
+   "k": "HK.800",
+   "l": 0,
+   "d": "Sosialisasi/Penyuluhan/Pembinaan Hukum"
+  },
+  {
+   "k": "HK.810",
+   "l": 1,
+   "d": "Berkas yang berhubungan dengan kegiatan sosialisasi atau penyuluhan hukum"
+  },
+  {
+   "k": "HK.820",
+   "l": 1,
+   "d": "Laporan hasil pelaksanaan sosialisasi penyuluhan hukum"
+  },
+  {
+   "k": "HK.900",
+   "l": 0,
+   "d": "Bantuan Konsultan Hukum/Advokasi"
+  },
+  {
+   "k": "HK.1000",
+   "l": 0,
+   "d": "Kasus/Sengketa Hukum"
+  },
+  {
+   "k": "HK.1010",
+   "l": 1,
+   "d": "Pidana"
+  },
+  {
+   "k": "HK.1011",
+   "l": 2,
+   "d": "Proses verbal mulai dari penyelidikan, penyidikan sampai dengan vonis"
+  },
+  {
+   "k": "HK.1012",
+   "l": 2,
+   "d": "Berkas pembelaan dan bantuan hukum"
+  },
+  {
+   "k": "HK.1013",
+   "l": 2,
+   "d": "Telaah hukum dan opini hukum"
+  },
+  {
+   "k": "HK.1020",
+   "l": 1,
+   "d": "Perdata"
+  },
+  {
+   "k": "HK.1021",
+   "l": 2,
+   "d": "Proses gugatan sampai dengan putusan"
+  },
+  {
+   "k": "HK.1022",
+   "l": 2,
+   "d": "Berkas pembelaan dan bantuan hukum"
+  },
+  {
+   "k": "HK.1023",
+   "l": 2,
+   "d": "Telaah hukum dan opini hukum"
+  },
+  {
+   "k": "HK.1030",
+   "l": 1,
+   "d": "Tata Usaha Negara"
+  },
+  {
+   "k": "HK.1031",
+   "l": 2,
+   "d": "Proses gugatan sampai dengan putusan"
+  },
+  {
+   "k": "HK.1032",
+   "l": 2,
+   "d": "Berkas pembelaan dan bantuan hukum"
+  },
+  {
+   "k": "HK.1033",
+   "l": 2,
+   "d": "Telaah hukum dan opini hukum"
+  },
+  {
+   "k": "HK.1040",
+   "l": 1,
+   "d": "Arbitrase"
+  },
+  {
+   "k": "HK.1041",
+   "l": 2,
+   "d": "Proses gugatan sampai dengan putusan"
+  },
+  {
+   "k": "HK.1042",
+   "l": 2,
+   "d": "Berkas pembelaan dan bantuan hukum"
+  },
+  {
+   "k": "HK.1043",
+   "l": 2,
+   "d": "Telaah hukum dan opini hukum"
+  },
+  {
+   "k": "OT.000",
+   "l": 0,
+   "d": "Organisasi"
+  },
+  {
+   "k": "OT.010",
+   "l": 1,
+   "d": "Pembentukan Organisasi"
+  },
+  {
+   "k": "OT.020",
+   "l": 1,
+   "d": "Pengubahan Organisasi"
+  },
+  {
+   "k": "OT.030",
+   "l": 1,
+   "d": "Pembubaran Organisasi"
+  },
+  {
+   "k": "OT.040",
+   "l": 1,
+   "d": "Evaluasi Kelembagaan"
+  },
+  {
+   "k": "OT.050",
+   "l": 1,
+   "d": "Uraian Jabatan :"
+  },
+  {
+   "k": "OT.100",
+   "l": 0,
+   "d": "Tata Laksana"
+  },
+  {
+   "k": "OT.110",
+   "l": 1,
+   "d": "Standar Kompetensi Jbatan Struktural dan Fungsional"
+  },
+  {
+   "k": "OT.120",
+   "l": 1,
+   "d": "Tata Hubungan Kerja :"
+  },
+  {
+   "k": "OT.130",
+   "l": 1,
+   "d": "Sistem dan Prosedur :"
+  },
+  {
+   "k": "HM.000",
+   "l": 0,
+   "d": "Keprotokolan"
+  },
+  {
+   "k": "HM.010",
+   "l": 1,
+   "d": "Penyelenggaraan acara kedinasan (upacara, pelantikan, peresmian, dan jamuan termasuka acara peringatan hari-hari besar)"
+  },
+  {
+   "k": "HM.020",
+   "l": 1,
+   "d": "Agenda kegiatan pimpinan"
+  },
+  {
+   "k": "HM.030",
+   "l": 1,
+   "d": "Kunjungan dinas :"
+  },
+  {
+   "k": "HM.031",
+   "l": 2,
+   "d": "Kunjungan dinas dalam dan luar negeri"
+  },
+  {
+   "k": "HM.032",
+   "l": 2,
+   "d": "Kunjungan dinas pimpinan lembaga/instansi"
+  },
+  {
+   "k": "HM.033",
+   "l": 2,
+   "d": "Kunjungan dinas pejabat lain/pegawai"
+  },
+  {
+   "k": "HM.040",
+   "l": 2,
+   "d": "Buku tamu"
+  },
+  {
+   "k": "HM.050",
+   "l": 2,
+   "d": "Daftar nama/alamat kantor/pejabat"
+  },
+  {
+   "k": "HM.100",
+   "l": 0,
+   "d": "Liputan Media Massa"
+  },
+  {
+   "k": "HM.200",
+   "l": 0,
+   "d": "Penyajian Informasi Kelembagaan"
+  },
+  {
+   "k": "HM.210",
+   "l": 1,
+   "d": "Kliping koran"
+  },
+  {
+   "k": "HM.220",
+   "l": 1,
+   "d": "Penerbitan majalah, buletin, koran, dan jurnal"
+  },
+  {
+   "k": "HM.230",
+   "l": 1,
+   "d": "Brosur/leaflet/poster/plakat"
+  },
+  {
+   "k": "HM.240",
+   "l": 1,
+   "d": "Pengumuman/pemberitaan"
+  },
+  {
+   "k": "HM.300",
+   "l": 0,
+   "d": "Hubungan Antar Lembaga"
+  },
+  {
+   "k": "HM.310",
+   "l": 1,
+   "d": "Hubungan antar lembaga pemerintah"
+  },
+  {
+   "k": "HM.320",
+   "l": 1,
+   "d": "Hubungan dengan organisasi sosial/LSM"
+  },
+  {
+   "k": "HM.330",
+   "l": 1,
+   "d": "Hubungan dengan perusahaan"
+  },
+  {
+   "k": "HM.340",
+   "l": 1,
+   "d": "Hubungan dengan perguruan tinggi/sekolah : magang, Pendidikan Sistem Ganda, Praktek Kerja Lapangan (PKL)"
+  },
+  {
+   "k": "HM.350",
+   "l": 1,
+   "d": "Forum kehumasan (Bakohumas/Perhumas)"
+  },
+  {
+   "k": "HM.360",
+   "l": 1,
+   "d": "Hubungan dengan media massa :"
+  },
+  {
+   "k": "HM.400",
+   "l": 0,
+   "d": "Dengar Pendapat/Hearing Dpr"
+  },
+  {
+   "k": "HM.500",
+   "l": 0,
+   "d": "Penyiapan Bahan Materi Pimpinan"
+  },
+  {
+   "k": "HM.600",
+   "l": 0,
+   "d": "Publikasi Melalui Media Cetak Maupun Elektronik"
+  },
+  {
+   "k": "HM.700",
+   "l": 0,
+   "d": "Pameran/Sayembara/Lomba/Festival, Pembuatan Spanduk Dan Iklan"
+  },
+  {
+   "k": "HM.800",
+   "l": 0,
+   "d": "Penghargaan/Kenang-Kenangan/Cindera Mata"
+  },
+  {
+   "k": "HM.900",
+   "l": 0,
+   "d": "Ucapan Terima Kasih, Ucapan Selamat, Bela Sungkawa, Permohonan Maaf"
+  },
+  {
+   "k": "KA.000",
+   "l": 0,
+   "d": "Pencetakan"
+  },
+  {
+   "k": "KA.010",
+   "l": 1,
+   "d": "Penyiapan pembuatan buku kerja dan kalender BPS"
+  },
+  {
+   "k": "KA.020",
+   "l": 1,
+   "d": "Penerimaan permintaan mencetak dan naskah yang akan dicetak"
+  },
+  {
+   "k": "KA.030",
+   "l": 1,
+   "d": "Menyusun perencanaan cetak"
+  },
+  {
+   "k": "KA.040",
+   "l": 1,
+   "d": "Pencetakan naskah, surat, dokumen secara digital dan risograph"
+  },
+  {
+   "k": "KA.100",
+   "l": 0,
+   "d": "Pengurusan Surat"
+  },
+  {
+   "k": "KA.110",
+   "l": 1,
+   "d": "Surat masuk/Surat keluar"
+  },
+  {
+   "k": "KA.120",
+   "l": 1,
+   "d": "Penggunaan Aplikasi Surat Menyurat"
+  },
+  {
+   "k": "KA.200",
+   "l": 0,
+   "d": "Pengelolaan Arsip Dinamis"
+  },
+  {
+   "k": "KA.210",
+   "l": 1,
+   "d": "Penyusunan Sistem Arsip"
+  },
+  {
+   "k": "KA.220",
+   "l": 1,
+   "d": "Penciptaan dan Pemberkasan Arsip"
+  },
+  {
+   "k": "KA.230",
+   "l": 1,
+   "d": "Pengelolahan Data Base menjadi Informasi"
+  },
+  {
+   "k": "KA.240",
+   "l": 1,
+   "d": "Alih Media"
+  },
+  {
+   "k": "KA.300",
+   "l": 0,
+   "d": "Penyimpanan Dan Pemeliharaan Arsip"
+  },
+  {
+   "k": "KA.310",
+   "l": 1,
+   "d": "Daftar Arsip"
+  },
+  {
+   "k": "KA.320",
+   "l": 1,
+   "d": "Pemeliharaan Arsip dan Ruang Penyimpanan (seperti kegiatan fumigrasi)"
+  },
+  {
+   "k": "KA.330",
+   "l": 1,
+   "d": "Daftar Pencarian Arsip"
+  },
+  {
+   "k": "KA.340",
+   "l": 1,
+   "d": "Daftar Arsip Informasi Publik"
+  },
+  {
+   "k": "KA.350",
+   "l": 1,
+   "d": "Daftar Arsip Vital/Aset"
+  },
+  {
+   "k": "KA.360",
+   "l": 1,
+   "d": "Layanan Arsip (peminjam, pengguna arsip)"
+  },
+  {
+   "k": "KA.370",
+   "l": 1,
+   "d": "Persetujuan Jadwal Retensi Arsip"
+  },
+  {
+   "k": "KA.400",
+   "l": 0,
+   "d": "Pemindahan Arsip"
+  },
+  {
+   "k": "KA.410",
+   "l": 1,
+   "d": "Pemindahan Arsip Inaktif"
+  },
+  {
+   "k": "KA.420",
+   "l": 1,
+   "d": "Daftar Arsip yang Dipindahkan"
+  },
+  {
+   "k": "KA.500",
+   "l": 0,
+   "d": "Pemusnahan Arsip Yang Tidak Bernilai Guna"
+  },
+  {
+   "k": "KA.510",
+   "l": 1,
+   "d": "Berita Acara Pemusnahan"
+  },
+  {
+   "k": "KA.520",
+   "l": 1,
+   "d": "Daftar Arsip Yang Dimusnahkan"
+  },
+  {
+   "k": "KA.530",
+   "l": 1,
+   "d": "Rekomendasi/Pertimbangan/Pemusnahan Arsip dari ANRI"
+  },
+  {
+   "k": "KA.540",
+   "l": 1,
+   "d": "Surat Keputusan Pemusnahan"
+  },
+  {
+   "k": "KA.600",
+   "l": 0,
+   "d": "Penyerahan Arsip Statis"
+  },
+  {
+   "k": "KA.610",
+   "l": 1,
+   "d": "Berita Acara Serah Terima Arsip"
+  },
+  {
+   "k": "KA.620",
+   "l": 1,
+   "d": "Daftar Arsip yang Diserahkan"
+  },
+  {
+   "k": "KA.700",
+   "l": 0,
+   "d": "Pembinaan Kearsipan"
+  },
+  {
+   "k": "KA.710",
+   "l": 1,
+   "d": "Pembinaan Arsiparis"
+  },
+  {
+   "k": "KA.720",
+   "l": 1,
+   "d": "Apresiasi/Sosialisasi/Penyuluhan Kearsipan, Diklat Profesi"
+  },
+  {
+   "k": "KA.730",
+   "l": 1,
+   "d": "Bimbingan Teknis"
+  },
+  {
+   "k": "KA.740",
+   "l": 1,
+   "d": "Penilaian dan Sertifikasi SDM Kearsipan"
+  },
+  {
+   "k": "KA.750",
+   "l": 1,
+   "d": "Supervisi dan Monitoring"
+  },
+  {
+   "k": "KA.760",
+   "l": 1,
+   "d": "Penilaian Dan Akreditasi Unit Kerja Kearsiapn"
+  },
+  {
+   "k": "KA.770",
+   "l": 1,
+   "d": "Implementasi Pengelolaan Arsip Elektronik"
+  },
+  {
+   "k": "KA.780",
+   "l": 1,
+   "d": "Penghargaan Kearsipan"
+  },
+  {
+   "k": "KA.790",
+   "l": 1,
+   "d": "Pengawasan Kearsipan"
+  },
+  {
+   "k": "RT.000",
+   "l": 0,
+   "d": "Telekomunikasi"
+  },
+  {
+   "k": "RT.100",
+   "l": 0,
+   "d": "Administrasi Penggunaan Fasilitas Kantor"
+  },
+  {
+   "k": "RT.200",
+   "l": 0,
+   "d": "Pengurusan Kendaraan Dinas"
+  },
+  {
+   "k": "RT.210",
+   "l": 1,
+   "d": "Pengurusan Surat Pengendaraan Dinas"
+  },
+  {
+   "k": "RT.220",
+   "l": 1,
+   "d": "Pemeliharaan dan Perbaikan"
+  },
+  {
+   "k": "RT.230",
+   "l": 1,
+   "d": "Pengurusan Kehilangan dan Masalah Kendaraan"
+  },
+  {
+   "k": "RT.300",
+   "l": 0,
+   "d": "Pemeliharaan Gedung Dan Taman"
+  },
+  {
+   "k": "RT.310",
+   "l": 1,
+   "d": "Pertamanan/Lanscaping"
+  },
+  {
+   "k": "RT.320",
+   "l": 1,
+   "d": "Penghijauan"
+  },
+  {
+   "k": "RT.330",
+   "l": 1,
+   "d": "Perbaikan Gedung"
+  },
+  {
+   "k": "RT.340",
+   "l": 1,
+   "d": "Perbaikan Rumah Dinas/Wisma"
+  },
+  {
+   "k": "RT.350",
+   "l": 1,
+   "d": "Kebersihan Gedung dan Taman"
+  },
+  {
+   "k": "RT.400",
+   "l": 0,
+   "d": "Pengelolaan Jaringan Listrik, Air, Telepon, Dan Komputer"
+  },
+  {
+   "k": "RT.410",
+   "l": 1,
+   "d": "Perbaikan/Pemeliharaan"
+  },
+  {
+   "k": "RT.420",
+   "l": 1,
+   "d": "Pemasangan"
+  },
+  {
+   "k": "RT.500",
+   "l": 0,
+   "d": "Ketertiban Dan Keamanan"
+  },
+  {
+   "k": "RT.510",
+   "l": 1,
+   "d": "Pengamanan, penjagaan,dan pengawasan terhadap pejabat, kantor, dan rumah dinas"
+  },
+  {
+   "k": "RT.511",
+   "l": 2,
+   "d": "daftar nama satuan pengamanan"
+  },
+  {
+   "k": "RT.512",
+   "l": 2,
+   "d": "daftar jaga/daftar piket"
+  },
+  {
+   "k": "RT.513",
+   "l": 2,
+   "d": "surat ijin keluar masuk orang atau barang"
+  },
+  {
+   "k": "RT.520",
+   "l": 1,
+   "d": "Laporan ketertiban dan keamanan :"
+  },
+  {
+   "k": "RT.521",
+   "l": 2,
+   "d": "kehilangan, kerusakan, kecelakaan, gangguan"
+  },
+  {
+   "k": "RT.600",
+   "l": 0,
+   "d": "Administrasi Pengelolaan Parkir"
+  },
+  {
+   "k": "PL.000",
+   "l": 0,
+   "d": "Rencana Kebutuhan Barang dan Jasa"
+  },
+  {
+   "k": "PL.010",
+   "l": 1,
+   "d": "usulan unit kerja"
+  },
+  {
+   "k": "PL.020",
+   "l": 1,
+   "d": "rencana kebutuhan lembaga pusat/daerah"
+  },
+  {
+   "k": "PL.100",
+   "l": 0,
+   "d": "Berkas Perkenalan"
+  },
+  {
+   "k": "PL.200",
+   "l": 0,
+   "d": "Pengadaan Barang"
+  },
+  {
+   "k": "PL.210",
+   "l": 1,
+   "d": "Pengadaan/Pembelian barang tidak melalui lelang (pengadaan langsung)"
+  },
+  {
+   "k": "PL.220",
+   "l": 1,
+   "d": "Pengadaan/Pembelian barang tidak melalui lelang"
+  },
+  {
+   "k": "PL.230",
+   "l": 1,
+   "d": "Perolehan barang melalui bantuan/hibah"
+  },
+  {
+   "k": "PL.240",
+   "l": 1,
+   "d": "Pengadaan barang melalui tukar menukar"
+  },
+  {
+   "k": "PL.250",
+   "l": 1,
+   "d": "Pemanfaatan barang melalui pinjam pakai"
+  },
+  {
+   "k": "PL.260",
+   "l": 1,
+   "d": "Pemanfaatan barang melalui sewa"
+  },
+  {
+   "k": "PL.270",
+   "l": 1,
+   "d": "Pemanfaatan barang melalui kerjasama pemanfaatan"
+  },
+  {
+   "k": "PL.280",
+   "l": 1,
+   "d": "Pemanfaatan barang melalui bangun serah guna/bangun serah guna"
+  },
+  {
+   "k": "PL.300",
+   "l": 0,
+   "d": "Pengadaan jasa"
+  },
+  {
+   "k": "PL.400",
+   "l": 0,
+   "d": "Laporan kemajuan pelaksanaan belanja modal"
+  },
+  {
+   "k": "PL.500",
+   "l": 0,
+   "d": "Inventarisasi"
+  },
+  {
+   "k": "PL.510",
+   "l": 1,
+   "d": "Inventarisasi Ruangan/Gedung/Bangunan"
+  },
+  {
+   "k": "PL.520",
+   "l": 1,
+   "d": "Inventarisasi Barang"
+  },
+  {
+   "k": "PL.530",
+   "l": 1,
+   "d": "Penyusunan Laporan Tahunan Inventaris BMN"
+  },
+  {
+   "k": "PL.540",
+   "l": 1,
+   "d": "Sensus BMN"
+  },
+  {
+   "k": "PL.600",
+   "l": 0,
+   "d": "Penyimpanan"
+  },
+  {
+   "k": "PL.610",
+   "l": 1,
+   "d": "Penatausahaan Penyimpanan Barang/Publikasi :"
+  },
+  {
+   "k": "PL.611",
+   "l": 2,
+   "d": "Tanda terima/surat pengantar/surat pengiriman barang"
+  },
+  {
+   "k": "PL.612",
+   "l": 2,
+   "d": "Surat pernyataan harga dan mutu barang"
+  },
+  {
+   "k": "PL.613",
+   "l": 2,
+   "d": "Berita acara serah terima barang hasil pengadaan"
+  },
+  {
+   "k": "PL.614",
+   "l": 2,
+   "d": "Buku penerimaan"
+  },
+  {
+   "k": "PL.615",
+   "l": 2,
+   "d": "Buku persediaan barang/kartu stock barang"
+  },
+  {
+   "k": "PL.616",
+   "l": 2,
+   "d": "Kartu barang/kartu gudang"
+  },
+  {
+   "k": "PL.620",
+   "l": 1,
+   "d": "Penyusunan Laporan Pesediaan Barang"
+  },
+  {
+   "k": "PL.700",
+   "l": 0,
+   "d": "Penyaluran"
+  },
+  {
+   "k": "PL.710",
+   "l": 1,
+   "d": "Penatausahaan Penyaluran Barang/Publikasi :"
+  },
+  {
+   "k": "PL.711",
+   "l": 2,
+   "d": "Surat Permintaan dari unit kerja/formulir permintaan"
+  },
+  {
+   "k": "PL.712",
+   "l": 2,
+   "d": "Surat Perintah Mengeluarkan Barang (SPMB)"
+  },
+  {
+   "k": "PL.713",
+   "l": 2,
+   "d": "Surat Perintah Mengeluarkan Barang Inventaris"
+  },
+  {
+   "k": "PL.714",
+   "l": 2,
+   "d": "Berita acara serah terima distribusi barang"
+  },
+  {
+   "k": "PL.800",
+   "l": 0,
+   "d": "Penghapusan Bmn"
+  },
+  {
+   "k": "PL.810",
+   "l": 1,
+   "d": "Penghapusan Barang Bergerak/Barang Inventaris Knator"
+  },
+  {
+   "k": "PL.900",
+   "l": 0,
+   "d": "Bukti-Bukti Kepemilikan Dan Kelengkapan Bmn"
+  },
+  {
+   "k": "DL.000",
+   "l": 0,
+   "d": "Perencanaan Diklat"
+  },
+  {
+   "k": "DL.010",
+   "l": 1,
+   "d": "Analisa kebutuhan penyelenggaraan diklat"
+  },
+  {
+   "k": "DL.020",
+   "l": 1,
+   "d": "Sistem dan metode"
+  },
+  {
+   "k": "DL.030",
+   "l": 1,
+   "d": "Kurikulum"
+  },
+  {
+   "k": "DL.040",
+   "l": 1,
+   "d": "Bahan ajar/Modul"
+  },
+  {
+   "k": "DL.050",
+   "l": 1,
+   "d": "Konsultasi penyelenggaraan diklat"
+  },
+  {
+   "k": "DL.100",
+   "l": 0,
+   "d": "Akreditasi Lembaga Diklat"
+  },
+  {
+   "k": "DL.110",
+   "l": 1,
+   "d": "Surat permohonan akreditasi"
+  },
+  {
+   "k": "DL.120",
+   "l": 1,
+   "d": "Laporan hasil verifikasi lapangan"
+  },
+  {
+   "k": "DL.130",
+   "l": 1,
+   "d": "Berita acara rapat verifikasi"
+  },
+  {
+   "k": "DL.140",
+   "l": 1,
+   "d": "Berita acara rapat tim penilai"
+  },
+  {
+   "k": "DL.150",
+   "l": 1,
+   "d": "Surat keputusan penetapan akreditasi"
+  },
+  {
+   "k": "DL.160",
+   "l": 1,
+   "d": "Sertifikat akreditasi"
+  },
+  {
+   "k": "DL.170",
+   "l": 1,
+   "d": "Laporan akreditasi lembaga diklat"
+  },
+  {
+   "k": "DL.200",
+   "l": 0,
+   "d": "Penyelenggaraan Diklat"
+  },
+  {
+   "k": "DL.210",
+   "l": 1,
+   "d": "Prajabatan"
+  },
+  {
+   "k": "DL.220",
+   "l": 1,
+   "d": "Kepemimpinan"
+  },
+  {
+   "k": "DL.230",
+   "l": 1,
+   "d": "Teknis"
+  },
+  {
+   "k": "DL.240",
+   "l": 1,
+   "d": "Fungsional"
+  },
+  {
+   "k": "DL.250",
+   "l": 1,
+   "d": "Evaluasi pasca diklat"
+  },
+  {
+   "k": "DL.300",
+   "l": 0,
+   "d": "Sertifikasi Sumberdaya Manusia Kediklatan"
+  },
+  {
+   "k": "DL.400",
+   "l": 0,
+   "d": "Sistem Informasi Diklat"
+  },
+  {
+   "k": "DL.410",
+   "l": 1,
+   "d": "Data lembaga dilat"
+  },
+  {
+   "k": "DL.420",
+   "l": 1,
+   "d": "Data prasarana diklat"
+  },
+  {
+   "k": "DL.430",
+   "l": 1,
+   "d": "Data sarana diklat"
+  },
+  {
+   "k": "DL.440",
+   "l": 1,
+   "d": "Data pengelola diklat"
+  },
+  {
+   "k": "DL.450",
+   "l": 1,
+   "d": "Data penyelenggaraan diklat"
+  },
+  {
+   "k": "DL.460",
+   "l": 1,
+   "d": "Data widyaiswara"
+  },
+  {
+   "k": "DL.470",
+   "l": 1,
+   "d": "Data program diklat"
+  },
+  {
+   "k": "DL.500",
+   "l": 0,
+   "d": "Registrasi Sertifikasi/Sttpl Peserta Diklat"
+  },
+  {
+   "k": "DL.510",
+   "l": 1,
+   "d": "Surat permohonan kode registrasi"
+  },
+  {
+   "k": "DL.520",
+   "l": 1,
+   "d": "Buku registrasi"
+  },
+  {
+   "k": "DL.530",
+   "l": 1,
+   "d": "Surat penyampaian kode registrasi"
+  },
+  {
+   "k": "DL.600",
+   "l": 0,
+   "d": "Evaluasi Penyelenggaraan Diklat"
+  },
+  {
+   "k": "DL.610",
+   "l": 1,
+   "d": "Evaluasi materi penyelenggaraan"
+  },
+  {
+   "k": "DL.620",
+   "l": 1,
+   "d": "Evaluasi pengajar/instruktur/fasilitator"
+  },
+  {
+   "k": "DL.630",
+   "l": 1,
+   "d": "Evaluasi peserta"
+  },
+  {
+   "k": "DL.640",
+   "l": 1,
+   "d": "Evaluasi sarana dan prasarana"
+  },
+  {
+   "k": "DL.650",
+   "l": 1,
+   "d": "Evaluasi alumni peserta"
+  },
+  {
+   "k": "DL.660",
+   "l": 1,
+   "d": "Laporan penyelenggaraan"
+  },
+  {
+   "k": "DL.670",
+   "l": 1,
+   "d": "Evaluasi alumni diklat"
+  },
+  {
+   "k": "PK.000",
+   "l": 0,
+   "d": "Penyimpanan Deposit Bahan Pustaka"
+  },
+  {
+   "k": "PK.010",
+   "l": 1,
+   "d": "Bukti penerimaan koleksi bahan pustaka deposit"
+  },
+  {
+   "k": "PK.020",
+   "l": 1,
+   "d": "Administrasi pengolahan deposit bahan pustaka"
+  },
+  {
+   "k": "PK.100",
+   "l": 0,
+   "d": "Pengadaan Bahan Pustaka"
+  },
+  {
+   "k": "PK.110",
+   "l": 1,
+   "d": "Buku induk koleksi"
+  },
+  {
+   "k": "PK.120",
+   "l": 1,
+   "d": "Daftar buku terseleksi"
+  },
+  {
+   "k": "PK.130",
+   "l": 1,
+   "d": "Daftar buku dalam pemesanan"
+  },
+  {
+   "k": "PK.140",
+   "l": 1,
+   "d": "Daftar buku dalam permintaan"
+  },
+  {
+   "k": "PK.200",
+   "l": 0,
+   "d": "Pengelolahan Bahan Pustaka"
+  },
+  {
+   "k": "PK.210",
+   "l": 1,
+   "d": "Lembar kerja pengolahan bahan pustaka (buram, pengkatalogan)"
+  },
+  {
+   "k": "PK.220",
+   "l": 1,
+   "d": "Shell list/jajaran kartu utama (master list)"
+  },
+  {
+   "k": "PK.230",
+   "l": 1,
+   "d": "Daftar tambahan buku (assesion list)"
+  },
+  {
+   "k": "PK.240",
+   "l": 1,
+   "d": "Daftar/jajaran kendali (subjek dan pengarang)"
+  },
+  {
+   "k": "PK.300",
+   "l": 0,
+   "d": "Layanan Jasa Perpustakaan Dan Informasi"
+  },
+  {
+   "k": "PK.310",
+   "l": 1,
+   "d": "Data dan -28 -tatistic anggota, pengunjung dan peminjaman bahan pustaka"
+  },
+  {
+   "k": "PK.320",
+   "l": 1,
+   "d": "Pertanyaan, rujukan dan jawaban"
+  },
+  {
+   "k": "PK.400",
+   "l": 0,
+   "d": "Preservasi Bahan Pustaka"
+  },
+  {
+   "k": "PK.410",
+   "l": 1,
+   "d": "Survei kondisi bahan pustaka"
+  },
+  {
+   "k": "PK.420",
+   "l": 1,
+   "d": "Reprogafi bahan pustaka"
+  },
+  {
+   "k": "PK.500",
+   "l": 0,
+   "d": "Pembinaan Perpustakaan"
+  },
+  {
+   "k": "PK.510",
+   "l": 1,
+   "d": "Bimbingan teknis"
+  },
+  {
+   "k": "PK.520",
+   "l": 1,
+   "d": "Penyuluhan"
+  },
+  {
+   "k": "PK.530",
+   "l": 1,
+   "d": "Sosialisasi"
+  },
+  {
+   "k": "IF.000",
+   "l": 0,
+   "d": "Rencana Strategis Masterplan Pembangunan Sistem Informasi"
+  },
+  {
+   "k": "IF.100",
+   "l": 0,
+   "d": "Dokumentasi Arsitektur"
+  },
+  {
+   "k": "IF.110",
+   "l": 1,
+   "d": "Sistem informasi"
+  },
+  {
+   "k": "IF.120",
+   "l": 1,
+   "d": "Sistem aplikasi"
+  },
+  {
+   "k": "IF.130",
+   "l": 1,
+   "d": "Infrastruktur"
+  },
+  {
+   "k": "IF.200",
+   "l": 0,
+   "d": "Perekaman Dan Pemutakhiran Data"
+  },
+  {
+   "k": "IF.210",
+   "l": 1,
+   "d": "Formulir isian"
+  },
+  {
+   "k": "IF.220",
+   "l": 1,
+   "d": "Daftar petugas perekaman"
+  },
+  {
+   "k": "IF.230",
+   "l": 1,
+   "d": "Jadwal pelaksanaan"
+  },
+  {
+   "k": "IF.240",
+   "l": 1,
+   "d": "Laporan hasil perekaman dan pemutakhiran data"
+  },
+  {
+   "k": "IF.300",
+   "l": 0,
+   "d": "Migrasi Sistem Aplikasi Data"
+  },
+  {
+   "k": "IF.400",
+   "l": 0,
+   "d": "Dokumen Hosting"
+  },
+  {
+   "k": "IF.410",
+   "l": 1,
+   "d": "Formulir permintaan hosting"
+  },
+  {
+   "k": "IF.420",
+   "l": 1,
+   "d": "Layanan hasil uji kelayakan"
+  },
+  {
+   "k": "IF.430",
+   "l": 1,
+   "d": "Laporan pelaksanaan hosting"
+  },
+  {
+   "k": "IF.500",
+   "l": 0,
+   "d": "Layanan Back-Up Data Digital"
+  },
+  {
+   "k": "PW.000",
+   "l": 0,
+   "d": "Rencana Pengawasan"
+  },
+  {
+   "k": "PW.010",
+   "l": 1,
+   "d": "Rencana Strategis Pengawasan"
+  },
+  {
+   "k": "PW.020",
+   "l": 1,
+   "d": "Rencana Kerja Tahunan"
+  },
+  {
+   "k": "PW.030",
+   "l": 1,
+   "d": "Rencana Kinerja Tahunan"
+  },
+  {
+   "k": "PW.040",
+   "l": 1,
+   "d": "Penetapan Kinerja Tahunan"
+  },
+  {
+   "k": "PW.050",
+   "l": 1,
+   "d": "Rakor Pengawasan Tingkat Nasional"
+  },
+  {
+   "k": "PW.100",
+   "l": 0,
+   "d": "Pelaksanaan Pengawasan"
+  },
+  {
+   "k": "PW.110",
+   "l": 1,
+   "d": "Naskah-naskah yang berkaitan dengan audit mulai dari surat penugasan sampai dengan surat menyurat"
+  },
+  {
+   "k": "PW.120",
+   "l": 1,
+   "d": "Laporan Hasil Audit (LHA), Laporan Hasil Pemeriksaan Operasional (LHPO), Laporan Hasil Evaluasi (LHE), Laporan Akuntansi (LA), Laporan Auditor Independent (LAI) yang memerlukan Tindak Lanjut (TL)"
+  },
+  {
+   "k": "PW.130",
+   "l": 1,
+   "d": "Laporan Hasil Audit Investigasi (LHAI) yang mengandung unsur Tindak Pidana Korupsi (TPK) dan memerlukan tindak lanjut"
+  },
+  {
+   "k": "PW.140",
+   "l": 1,
+   "d": "Laporan Perkembangan Penanganan Surat Pengaduan Masyarakat"
+  },
+  {
+   "k": "PW.150",
+   "l": 1,
+   "d": "Laporan Pemutakhiran Data"
+  },
+  {
+   "k": "PW.160",
+   "l": 1,
+   "d": "Laporan Perkembangan BMN"
+  },
+  {
+   "k": "PW.170",
+   "l": 1,
+   "d": "Laporan kegiatan pendampingan penyusunan laporan keuangan dan Reviu Department/LPND"
+  },
+  {
+   "k": "PW.180",
+   "l": 1,
+   "d": "Good Corporate Governance (GCG)"
+  },
+  {
+   "k": "TS.000",
+   "l": 0,
+   "d": "Penyusunan Rencana Kegiatan Bidang Transformasi Statistik (Tor)"
+  },
+  {
+   "k": "TS.010",
+   "l": 1,
+   "d": "Transformasi Proses Bisnis Statistik"
+  },
+  {
+   "k": "TS.020",
+   "l": 1,
+   "d": "Transformasi TIK dan Komunikasi"
+  },
+  {
+   "k": "TS.030",
+   "l": 1,
+   "d": "Transformasi Manajemen Sumberdaya Manusia dan Kelembagaan"
+  },
+  {
+   "k": "TS.100",
+   "l": 0,
+   "d": "Penyusunan Bahan Terkait Transformasi Statistik"
+  },
+  {
+   "k": "TS.110",
+   "l": 1,
+   "d": "Rencana Sarana dan Prasarana Transformasi Statistik"
+  },
+  {
+   "k": "TS.120",
+   "l": 1,
+   "d": "Statistical Busines Frame Work and Architecture (SBFA)"
+  },
+  {
+   "k": "TS.130",
+   "l": 1,
+   "d": "Analysis Document"
+  },
+  {
+   "k": "TS.140",
+   "l": 1,
+   "d": "Csi"
+  },
+  {
+   "k": "TS.150",
+   "l": 1,
+   "d": "Bpr"
+  },
+  {
+   "k": "TS.160",
+   "l": 1,
+   "d": "Sosialisasi, Internalisasi, Workshop terkait kegiatan transformasi"
+  },
+  {
+   "k": "TS.170",
+   "l": 1,
+   "d": "Deliverables"
+  },
+  {
+   "k": "TS.200",
+   "l": 0,
+   "d": "Manajemen Perubahan"
+  },
+  {
+   "k": "TS.210",
+   "l": 1,
+   "d": "Steering Committee (Dewan Pengarah)"
+  },
+  {
+   "k": "TS.220",
+   "l": 1,
+   "d": "Change Agent"
+  },
+  {
+   "k": "TS.230",
+   "l": 1,
+   "d": "Change Leader"
+  },
+  {
+   "k": "TS.240",
+   "l": 1,
+   "d": "Change Champion"
+  },
+  {
+   "k": "TS.250",
+   "l": 1,
+   "d": "Working Group"
+  },
+  {
+   "k": "TS.260",
+   "l": 1,
+   "d": "Evaluasi dan Monitoring Perkembangan Program STATCAP CERDAS; Sensus Daring/CPOC"
+  },
+  {
+   "k": "TS.270",
+   "l": 1,
+   "d": "Sosialisasi, Internalisasi, Workshop terkait kegiatan Manajemen Perubahan, Kick of Meeting"
+  },
+  {
+   "k": "TS.300",
+   "l": 0,
+   "d": "Keterpaduan Transformasi"
+  },
+  {
+   "k": "TS.310",
+   "l": 1,
+   "d": "Mendukung Implementasi Transformasi : CAPI SAKERNAS, Continous Survey"
+  },
+  {
+   "k": "TS.400",
+   "l": 0,
+   "d": "Laporan Transformasi Statistik"
+  },
+  {
+   "k": "TS.410",
+   "l": 1,
+   "d": "Laporan Kemajuan"
+  },
+  {
+   "k": "TS.420",
+   "l": 1,
+   "d": "Laporan Bulanan"
+  },
+  {
+   "k": "TS.430",
+   "l": 1,
+   "d": "Laporan Triwulanan"
+  },
+  {
+   "k": "TS.440",
+   "l": 1,
+   "d": "Laporan Tahunan"
+  }
+ ]
+}

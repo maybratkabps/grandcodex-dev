@@ -1,0 +1,33 @@
+/* GrandCodex — Tombol & panel Tema (skema warna, ukuran teks, jenis huruf) */
+.themebtn{margin-left:auto;width:auto;padding:0 10px;display:inline-flex;gap:6px;align-items:center;border-color:var(--line)}
+.themebtn .tlabel{font-size:13px;font-weight:500}
+.themebtn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.themebtn .i-sun{display:none}
+.themepop{position:fixed;z-index:60;width:300px;max-width:calc(100vw - 16px);background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-lg);padding:14px}
+.themepop .tp-h{font-weight:650;font-size:15px;margin-bottom:6px}
+.themepop .tp-l{font-size:12px;font-weight:600;color:var(--muted);margin:10px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.tp-mode{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--ro);padding:3px;border-radius:var(--r)}
+.tp-mode button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:12.5px;padding:7px 4px;border-radius:6px;cursor:pointer}
+.tp-mode button.on{background:var(--card);box-shadow:var(--sh);font-weight:600}
+.tp-sch{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.tp-sch button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:12.5px;padding:6px 8px;border-radius:var(--r);cursor:pointer;text-align:left}
+.tp-sch button:hover{background:var(--ro)}
+.tp-sch button.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset;font-weight:600}
+.tp-sch .sw{width:22px;height:22px;border-radius:6px;border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.tp-sch .sw i{width:12px;height:12px;border-radius:50%}
+.themepop .tp-f{font-size:11.5px;margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.themepop{max-height:calc(100vh - 72px);overflow:auto;width:340px}
+.tp-sch .sw{position:relative;overflow:hidden;width:26px;height:22px}
+.tp-sch .sw span{position:absolute;right:0;top:0;bottom:0;width:45%}
+.tp-sch .sw i{position:relative;z-index:1}
+.tp-size{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.tp-size button{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;border-radius:var(--r);padding:6px 2px;cursor:pointer;display:grid;justify-items:center;gap:1px;line-height:1.1}
+.tp-size button span{font-weight:700}
+.tp-size button small{font-size:10.5px;color:var(--muted)}
+.tp-size button.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+#tpFont{width:100%}
+.tp-light{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.tp-light input{flex:1;padding:0;border:0;background:transparent;accent-color:var(--accent);height:24px}
+@media (max-width:600px){
+.themebtn .tlabel{display:none}
+}

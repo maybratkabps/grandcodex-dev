@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk — GrandCodex</title>
+<link rel="icon" href="assets/logo-bps.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/paperpillar.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-page">
+<!-- uicons:start -->
+<!-- Uicons by Flaticon (https://www.flaticon.com/uicons) — dibuat oleh scripts/uicons.py, jangan disunting -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="fi-document" viewBox="0 0 24 24"><path d="M17.04 14Q17.04 14.4 16.72 14.68Q16.4 14.96 16 14.96H8Q7.6 15.04 7.28 14.72Q6.96 14.4 6.96 14Q6.96 13.6 7.28 13.28Q7.6 12.96 8 12.96H16Q16.4 12.96 16.72 13.28Q17.04 13.6 16.96 14ZM13.04 16.96H8Q7.6 16.96 7.32 17.28Q7.04 17.6 7.04 18Q7.04 18.4 7.32 18.68Q7.6 18.96 8 18.96H13.04Q13.44 18.96 13.72 18.68Q14 18.4 14 18Q14 17.6 13.72 17.32Q13.44 17.04 13.04 17.04ZM22 10.48V18.96Q22 20.32 21.32 21.48Q20.64 22.64 19.48 23.32Q18.32 24 17.04 24H7.04Q5.68 24 4.52 23.32Q3.36 22.64 2.68 21.48Q2 20.32 2 18.96V4.96Q2 3.68 2.68 2.52Q3.36 1.36 4.52 0.68Q5.68 0 6.96 0H11.52Q12.88 0 14.2 0.52Q15.52 1.04 16.48 2.08L19.92 5.52Q20.96 6.48 21.48 7.8Q22 9.12 22 10.48ZM15.04 3.44Q14.56 3.04 14 2.72V6.96Q14 7.44 14.28 7.72Q14.56 8 14.96 8H19.28Q18.96 7.44 18.56 6.96ZM20 10.48Q20 10.4 20 10.16L19.92 10H15.04Q13.76 10 12.88 9.12Q12 8.24 12 6.96V2.08L11.52 2H7.04Q5.76 2 4.88 2.88Q4 3.76 4 5.04V18.96Q4 20.24 4.88 21.12Q5.76 22 7.04 22H17.04Q18.24 22 19.12 21.12Q20 20.24 20 18.96Z"/></symbol><symbol id="fi-document-signed" viewBox="0 0 24 24"><path d="M19.52 3.12 17.84 1.44Q17.2 0.72 16.28 0.36Q15.36 0 14.32 0H8Q6.64 0 5.48 0.68Q4.32 1.36 3.68 2.52Q3.04 3.68 2.96 4.96V18.96Q3.04 20.32 3.68 21.48Q4.32 22.64 5.48 23.32Q6.64 24 8 24H16Q17.36 24 18.52 23.32Q19.68 22.64 20.32 21.48Q20.96 20.32 21.04 18.96V6.64Q21.04 5.68 20.64 4.76Q20.24 3.84 19.52 3.12ZM18.16 4.56Q18.32 4.72 18.48 4.96H16V2.48Q16.24 2.64 16.48 2.88ZM19.04 18.96Q19.04 20.24 18.16 21.12Q17.28 22 16 22H8Q6.72 22 5.84 21.12Q4.96 20.24 4.96 19.04V4.96Q5.04 3.76 5.88 2.88Q6.72 2 8 2H14V4.96Q14 5.84 14.6 6.44Q15.2 7.04 16 6.96H19.04ZM16 8.96Q16.4 8.96 16.72 9.28Q17.04 9.6 17.04 10Q17.04 10.4 16.72 10.72Q16.4 11.04 16 11.04H8Q7.6 10.96 7.32 10.68Q7.04 10.4 7.04 10Q7.04 9.6 7.32 9.28Q7.6 8.96 8 8.96ZM17.04 14Q17.04 14.4 16.72 14.68Q16.4 14.96 16 14.96H8Q7.6 15.04 7.32 14.72Q7.04 14.4 7.04 14Q7.04 13.6 7.32 13.28Q7.6 12.96 8 12.96H16Q16.4 12.96 16.72 13.28Q17.04 13.6 17.04 14ZM16.8 17.44Q17.04 17.76 17 18.16Q16.96 18.56 16.56 18.8Q15.04 19.92 13.12 20Q12 20 11.12 19.28Q10.72 19.04 10.4 19.04Q9.44 19.12 8.64 19.76Q8.24 20 7.84 19.96Q7.44 19.92 7.2 19.6Q6.96 19.28 7 18.88Q7.04 18.48 7.36 18.24Q8.72 17.12 10.4 17.04Q11.44 17.04 12.24 17.68Q12.64 18 13.12 18Q14.4 17.92 15.44 17.2Q15.76 16.96 16.16 17Q16.56 17.04 16.8 17.44Z"/></symbol><symbol id="fi-eye" viewBox="0 0 24 24"><path d="M23.28 9.44Q21.68 6.8 19.36 5.12Q16.08 2.64 12 2.64Q7.92 2.64 4.64 5.12Q2.32 6.8 0.72 9.44Q0 10.64 0 12Q0 13.36 0.72 14.56Q2.32 17.2 4.64 18.88Q7.92 21.36 12 21.36Q16.08 21.36 19.36 18.88Q21.68 17.2 23.28 14.56Q24 13.36 24 12Q24 10.64 23.28 9.44ZM21.6 13.52Q20.16 15.76 18.24 17.28Q15.44 19.36 12 19.36Q8.56 19.36 5.76 17.28Q3.84 15.76 2.4 13.52Q2 12.8 2 12Q2 11.2 2.4 10.48Q3.84 8.24 5.76 6.72Q8.56 4.64 12 4.64Q15.44 4.64 18.24 6.72Q20.16 8.24 21.6 10.48Q22 11.2 22 12Q22 12.8 21.6 13.52ZM12 6.96Q10.64 7.04 9.48 7.68Q8.32 8.32 7.68 9.48Q7.04 10.64 7.04 12Q7.04 13.36 7.68 14.52Q8.32 15.68 9.48 16.32Q10.64 16.96 12 17Q13.36 17.04 14.52 16.36Q15.68 15.68 16.36 14.52Q17.04 13.36 17 12Q16.96 10.64 16.32 9.48Q15.68 8.32 14.52 7.68Q13.36 7.04 12 6.96ZM12 14.96Q10.72 14.96 9.88 14.12Q9.04 13.28 9.04 12Q9.04 10.72 9.88 9.84Q10.72 8.96 12 8.96Q13.28 8.96 14.16 9.84Q15.04 10.72 15.04 12Q15.04 13.28 14.16 14.16Q13.28 15.04 12 14.96Z"/></symbol><symbol id="fi-eye-crossed" viewBox="0 0 24 24"><path d="M23.28 9.44Q21.92 7.2 19.92 5.52L22.72 2.72Q22.96 2.4 22.96 2Q22.96 1.6 22.68 1.32Q22.4 1.04 22 1.04Q21.6 1.04 21.28 1.28L18.24 4.32Q15.36 2.64 12 2.64Q7.92 2.64 4.64 5.12Q2.32 6.8 0.72 9.44Q0 10.64 0 12Q0 13.36 0.72 14.56Q2.08 16.8 4.08 18.48L1.28 21.28Q0.88 21.68 1.04 22.24Q1.2 22.8 1.76 22.96Q2.32 23.12 2.72 22.72L5.76 19.68Q8.64 21.36 12 21.36Q16.08 21.36 19.36 18.88Q21.68 17.2 23.28 14.56Q24 13.36 24 12Q24 10.64 23.28 9.44ZM2.4 13.52Q2 12.8 2 12Q2 11.2 2.4 10.48Q3.84 8.16 5.76 6.72Q8.56 4.64 12 4.64Q14.56 4.64 16.8 5.84L14.72 7.84Q13.28 6.88 11.52 7.04Q9.76 7.2 8.48 8.48Q7.2 9.76 7.04 11.52Q6.88 13.28 7.84 14.72L5.52 17.04Q3.68 15.6 2.4 13.52ZM15.04 12Q15.04 13.28 14.16 14.16Q13.28 15.04 12 14.96Q11.36 14.96 10.72 14.72L14.72 10.72Q14.96 11.36 14.96 12ZM9.04 12Q9.04 10.72 9.88 9.84Q10.72 8.96 12 8.96Q12.64 9.04 13.28 9.28L9.28 13.28Q9.04 12.64 9.04 12ZM21.6 13.52Q20.16 15.84 18.24 17.28Q15.44 19.36 12 19.36Q9.44 19.36 7.2 18.16L9.28 16.16Q10.72 17.12 12.48 16.96Q14.24 16.8 15.52 15.52Q16.8 14.24 16.96 12.48Q17.12 10.72 16.16 9.28L18.48 6.96Q20.32 8.4 21.6 10.48Q22 11.2 22 12Q22 12.8 21.6 13.52Z"/></symbol></svg>
+<!-- uicons:end -->
+<!-- latar: wallpaper yang diunggah Admin (diburamkan); tanpa wallpaper → gradasi pastel -->
+<div class="lg-bg" aria-hidden="true"></div>
+<div class="lg-shell">
+  <main class="login-box">
+    <div class="lg-logo"><span class="lg-mark"><img src="assets/logo-bps.svg" alt="Logo BPS" width="22" height="17"></span>GrandCodex</div>
+    <h1>Masuk</h1>
+    <p class="lg-sub">BPS Kabupaten Maybrat — masuk dengan akun Anda.</p>
+    <form id="loginForm" autocomplete="on" novalidate>
+      <label for="lgUser">Username</label>
+      <input id="lgUser" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="nama pengguna" required autofocus>
+      <label for="lgPass">Password</label>
+      <div class="lg-pw">
+        <input id="lgPass" name="password" type="password" autocomplete="current-password" placeholder="Password" required>
+        <button type="button" class="lg-eye" id="lgShow" aria-label="Tampilkan password" aria-pressed="false" title="Tampilkan password">
+          <svg class="fi i-on" aria-hidden="true"><use href="#fi-eye"/></svg>
+          <svg class="fi i-off" aria-hidden="true"><use href="#fi-eye-crossed"/></svg>
+        </button>
+      </div>
+      <p class="lg-forgot">Lupa password? Hubungi Admin.</p>
+      <div class="login-err" id="lgErr" role="alert" hidden></div>
+      <button class="lg-btn" type="submit" id="lgBtn">Masuk</button>
+    </form>
+    <p class="lg-foot">Surat Tugas · SPD · Honor · Anggaran<br><small>Ikon: <a href="https://www.flaticon.com/uicons" target="_blank" rel="noopener">Uicons by Flaticon</a></small></p>
+  </main>
+  <div class="lg-art" aria-hidden="true">
+    <div class="lg-art-def">
+      <i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="b5"></i>
+      <span class="lg-big"><svg class="fi" aria-hidden="true"><use href="#fi-document-signed"/></svg></span>
+    </div>
+  </div>
+</div>
+<script src="js/login.js"></script>
+</body>
+</html>
